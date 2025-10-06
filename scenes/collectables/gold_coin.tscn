@@ -1,0 +1,68 @@
+[gd_scene load_steps=12 format=3 uid="uid://bbcwyt1o3e3f7"]
+
+[ext_resource type="Script" uid="uid://7skhbeerwke1" path="res://scripts/collectable/gold_coin.gd" id="1_rlwc1"]
+[ext_resource type="Texture2D" uid="uid://clrrmfcumvl6w" path="res://assets/captain/Pirate Treasure/Sprites/Coin Effect/01.png" id="2_egn6r"]
+[ext_resource type="Texture2D" uid="uid://drajoi0ejlowt" path="res://assets/captain/Pirate Treasure/Sprites/Coin Effect/02.png" id="3_es7bp"]
+[ext_resource type="Texture2D" uid="uid://d1cboba7xntvb" path="res://assets/captain/Pirate Treasure/Sprites/Coin Effect/03.png" id="4_ddnfk"]
+[ext_resource type="Texture2D" uid="uid://bm0fbnmtk3reb" path="res://assets/captain/Pirate Treasure/Sprites/Gold Coin/01.png" id="5_3regr"]
+[ext_resource type="Texture2D" uid="uid://y6ud3j33e3gk" path="res://assets/captain/Pirate Treasure/Sprites/Gold Coin/02.png" id="6_8t2vd"]
+[ext_resource type="Texture2D" uid="uid://20i4f855rg0e" path="res://assets/captain/Pirate Treasure/Sprites/Gold Coin/03.png" id="7_5trur"]
+[ext_resource type="Texture2D" uid="uid://b62dvrimrhbva" path="res://assets/captain/Pirate Treasure/Sprites/Gold Coin/04.png" id="8_xb5hj"]
+[ext_resource type="AudioStream" uid="uid://cqvqqu5876tty" path="res://assets/sfx/Gameplay/5. Collectibles/Collectibles_8.wav" id="9_egn6r"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ty1g6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_egn6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_es7bp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ddnfk")
+}],
+"loop": false,
+"name": &"collect",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_3regr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8t2vd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5trur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xb5hj")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2cjbq"]
+radius = 5.0
+
+[node name="GoldCoin" type="Area2D"]
+collision_layer = 0
+script = ExtResource("1_rlwc1")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ty1g6")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_2cjbq")
+
+[node name="CollectSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_egn6r")
+bus = &"SFX"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_sprite_animation_finished"]

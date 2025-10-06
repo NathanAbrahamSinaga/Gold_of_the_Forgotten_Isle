@@ -1,0 +1,1176 @@
+[gd_scene load_steps=126 format=3 uid="uid://dnekw1ik6mw7h"]
+
+[ext_resource type="Texture2D" uid="uid://0s8pmhaprj3o" path="res://assets/captain/Palm Tree Island/Sprites/Background/Additional Sky.png" id="1_2wyq8"]
+[ext_resource type="Script" uid="uid://cm0rfv2gr0awt" path="res://scripts/player/player.gd" id="1_jbj1t"]
+[ext_resource type="Texture2D" uid="uid://d1b2wbbij17sm" path="res://assets/captain/Palm Tree Island/Sprites/Terrain/Terrain (32x32).png" id="1_muem4"]
+[ext_resource type="Texture2D" uid="uid://c34n0phh5m8rl" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 01.png" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://01l54bipj3ln" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/04-Fall/Fall 01.png" id="2_muem4"]
+[ext_resource type="Texture2D" uid="uid://cda00ev86gg0p" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 02.png" id="2_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://c5mail3ohqyl5" path="res://assets/captain/Palm Tree Island/Sprites/Background/BG Image.png" id="2_vxglm"]
+[ext_resource type="Texture2D" uid="uid://d3hab7oqxibyy" path="res://assets/captain/Palm Tree Island/Sprites/Background/Additional Water.png" id="3_2f3dj"]
+[ext_resource type="Texture2D" uid="uid://dy0850706gswo" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 03.png" id="3_tefeu"]
+[ext_resource type="Texture2D" uid="uid://sntrhaneh1o1" path="res://assets/captain/Palm Tree Island/Sprites/Background/Water Reflect Big 01.png" id="4_fv21b"]
+[ext_resource type="Texture2D" uid="uid://br0ef77y03yf2" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 04.png" id="4_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://dp7jm1rjg4gp7" path="res://assets/captain/Palm Tree Island/Sprites/Background/Water Reflect Big 02.png" id="5_tel4y"]
+[ext_resource type="Texture2D" uid="uid://ck2ril6chv3bw" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 05.png" id="5_tipki"]
+[ext_resource type="Texture2D" uid="uid://ber20n5t54wj6" path="res://assets/captain/Palm Tree Island/Sprites/Background/Water Reflect Big 03.png" id="6_qkpxi"]
+[ext_resource type="Texture2D" uid="uid://c2jcxehby7sdh" path="res://assets/captain/Palm Tree Island/Sprites/Background/Water Reflect Big 04.png" id="7_5q0nq"]
+[ext_resource type="Texture2D" uid="uid://bqqbnx4wbhohr" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/03-Jump/Jump 01.png" id="8_dp3eg"]
+[ext_resource type="Texture2D" uid="uid://bfruy74tj75s7" path="res://assets/captain/Palm Tree Island/Sprites/Background/Small Cloud 1.png" id="8_j8jky"]
+[ext_resource type="Script" uid="uid://jh6ul3kieo8s" path="res://scripts/scrolling_background.gd" id="8_qkpxi"]
+[ext_resource type="Texture2D" uid="uid://dov0b6a2dm8pl" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/03-Jump/Jump 02.png" id="9_0ld40"]
+[ext_resource type="Texture2D" uid="uid://c165p45m1r0v4" path="res://assets/captain/Palm Tree Island/Sprites/Background/Big Clouds.png" id="9_5q0nq"]
+[ext_resource type="Texture2D" uid="uid://bfkm7hhpxx8xn" path="res://assets/captain/Palm Tree Island/Sprites/Background/Small Cloud 2.png" id="9_kmb1v"]
+[ext_resource type="Texture2D" uid="uid://dsu5ptg35e0ro" path="res://assets/captain/Palm Tree Island/Sprites/Background/Small Cloud 3.png" id="10_fuf3a"]
+[ext_resource type="Texture2D" uid="uid://ooilvp6tvus1" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/03-Jump/Jump 03.png" id="10_gqmmt"]
+[ext_resource type="Texture2D" uid="uid://15i6k7nx56pc" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 01.png" id="11_yc10j"]
+[ext_resource type="Texture2D" uid="uid://ddlu1t8bdvwwe" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 02.png" id="12_jscy8"]
+[ext_resource type="Texture2D" uid="uid://cgrg0bnc0micm" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 03.png" id="13_pm3ni"]
+[ext_resource type="PackedScene" uid="uid://bbcwyt1o3e3f7" path="res://scenes/collectables/gold_coin.tscn" id="14_kmb1v"]
+[ext_resource type="Texture2D" uid="uid://1y27sakydoq8" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 04.png" id="14_y6deb"]
+[ext_resource type="Texture2D" uid="uid://bx7fqaku50np3" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 05.png" id="15_og1vs"]
+[ext_resource type="Texture2D" uid="uid://or1ems8fyfom" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 06.png" id="16_2wyq8"]
+[ext_resource type="Texture2D" uid="uid://dvw3603pkwxfu" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 01.png" id="16_kjtvk"]
+[ext_resource type="Texture2D" uid="uid://dsoipguleesly" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/12-Fall Sword/Fall Sword 01.png" id="17_bjg73"]
+[ext_resource type="Texture2D" uid="uid://vyjo88koh76" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 02.png" id="17_xrs0c"]
+[ext_resource type="Script" uid="uid://dpw22xl25g68c" path="res://scripts/player/states/player_idle_state.gd" id="18_dp3eg"]
+[ext_resource type="Script" uid="uid://b0j8ssmi2ir5f" path="res://scripts/fsm/fsm.gd" id="18_jscy8"]
+[ext_resource type="Texture2D" uid="uid://b2p0quqfdluk7" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 03.png" id="18_xljpf"]
+[ext_resource type="Script" uid="uid://cd71g6s8ywv8h" path="res://scripts/player/states/player_run_state.gd" id="19_0ld40"]
+[ext_resource type="Texture2D" uid="uid://yhtvg446grph" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/16-Attack 2/Attack 2 01.png" id="19_j4bwh"]
+[ext_resource type="Script" uid="uid://ilttsbve8skj" path="res://scripts/player/states/player_jump_state.gd" id="20_gqmmt"]
+[ext_resource type="Texture2D" uid="uid://b5c82vbuj0on6" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/16-Attack 2/Attack 2 02.png" id="20_ksmap"]
+[ext_resource type="Script" uid="uid://ddf1dafqgi607" path="res://scripts/player/states/player_fall_state.gd" id="21_yc10j"]
+[ext_resource type="Texture2D" uid="uid://cl4nc6s32n6ee" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/16-Attack 2/Attack 2 03.png" id="21_ygd8o"]
+[ext_resource type="Texture2D" uid="uid://b8wg4p88x2qmo" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/17-Attack 3/Attack 3 01.png" id="22_2s0kr"]
+[ext_resource type="Texture2D" uid="uid://wub86jdytv8t" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 01.png" id="23_bu4jf"]
+[ext_resource type="Script" uid="uid://cg0re6tuooyqv" path="res://scripts/input_handler.gd" id="23_pm3ni"]
+[ext_resource type="Texture2D" uid="uid://n1sfvnrn08ya" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/17-Attack 3/Attack 3 02.png" id="23_xaipn"]
+[ext_resource type="Texture2D" uid="uid://dj0ybyve360k3" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/17-Attack 3/Attack 3 03.png" id="24_ndrjj"]
+[ext_resource type="Texture2D" uid="uid://x84ivxs4hmgr" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 02.png" id="24_o7ddy"]
+[ext_resource type="Texture2D" uid="uid://bj2h2t6ub0k53" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 03.png" id="25_0loja"]
+[ext_resource type="Texture2D" uid="uid://kuaqan86j8cd" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 01.png" id="25_v0wtd"]
+[ext_resource type="Texture2D" uid="uid://b0r2h35w3jwkj" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 04.png" id="26_ids8r"]
+[ext_resource type="Texture2D" uid="uid://drtqnf7x5p6v5" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 02.png" id="26_sgvw8"]
+[ext_resource type="Texture2D" uid="uid://b7kung538mulp" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 03.png" id="27_6nfnn"]
+[ext_resource type="Texture2D" uid="uid://4ljhnab2s6hu" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/09-Idle Sword/Idle Sword 05.png" id="27_dnhof"]
+[ext_resource type="Texture2D" uid="uid://dj5csoxbfn5o5" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/08-Dead Ground/Dead Ground 04.png" id="28_4ue30"]
+[ext_resource type="Texture2D" uid="uid://wpc5fvbn5vho" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 01.png" id="29_k42av"]
+[ext_resource type="Texture2D" uid="uid://cv68kwrmejn8y" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 02.png" id="30_gr8w0"]
+[ext_resource type="Texture2D" uid="uid://bfacnn7unsf5a" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 01.png" id="31_1v6qk"]
+[ext_resource type="Texture2D" uid="uid://b8nmgbw70v4ch" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 03.png" id="31_673bd"]
+[ext_resource type="Texture2D" uid="uid://cojkmxmtgu1lq" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/07-Dead Hit/Dead Hit 04.png" id="32_akjxb"]
+[ext_resource type="Texture2D" uid="uid://bxmygerhd5avn" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 02.png" id="32_augu2"]
+[ext_resource type="Texture2D" uid="uid://cs5pau73umodp" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/11-Jump Sword/Jump Sword 03.png" id="33_tm6hj"]
+[ext_resource type="Texture2D" uid="uid://ci6egtaws72p8" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 01.png" id="35_vrx01"]
+[ext_resource type="Texture2D" uid="uid://b8nc2ngwrwqft" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 02.png" id="36_1uevf"]
+[ext_resource type="Texture2D" uid="uid://cxqafo7r07ii3" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 03.png" id="37_tc087"]
+[ext_resource type="Texture2D" uid="uid://bio1v0as3fler" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/06-Hit/Hit 04.png" id="38_73205"]
+[ext_resource type="Texture2D" uid="uid://dfrg52inskyeq" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 01.png" id="39_0tljd"]
+[ext_resource type="Texture2D" uid="uid://d4aegbxjo6jbw" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 01.png" id="40_kf5aa"]
+[ext_resource type="Texture2D" uid="uid://dc8cyapsfojgw" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 02.png" id="40_mgpkq"]
+[ext_resource type="Texture2D" uid="uid://bobcui73h2ttu" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 03.png" id="41_t5ykj"]
+[ext_resource type="Texture2D" uid="uid://cds8rhvhdktx8" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 03.png" id="41_xmrkg"]
+[ext_resource type="Texture2D" uid="uid://3h74g0v4y0qg" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 04.png" id="42_e755i"]
+[ext_resource type="Texture2D" uid="uid://8kwomm3cv7bw" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/14-Hit Sword/Hit Sword 04.png" id="42_wvlrk"]
+[ext_resource type="Texture2D" uid="uid://bbsfkr0w2g51c" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 05.png" id="43_ro3en"]
+[ext_resource type="Texture2D" uid="uid://b1un3ju4mbblm" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/10-Run Sword/Run Sword 06.png" id="44_od4ux"]
+[ext_resource type="AudioStream" uid="uid://jylkjh8bun0b" path="res://assets/sfx/Gameplay/3. Movement/Steps_1.wav" id="48_0loja"]
+[ext_resource type="AudioStream" uid="uid://bblw2vot2ybkf" path="res://assets/sfx/Gameplay/3. Movement/Jump_3.wav" id="49_bu4jf"]
+[ext_resource type="AudioStream" uid="uid://cf74ctr4osq3e" path="res://assets/sfx/Gameplay/3. Movement/Steps_2.wav" id="51_o7ddy"]
+[ext_resource type="PackedScene" uid="uid://s8ps7uagvptu" path="res://scenes/collectables/sword.tscn" id="51_xhfw6"]
+[ext_resource type="Texture2D" uid="uid://4inpwxcsu863" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/24-Attack 1/Attack 1 01.png" id="54_ih3m7"]
+[ext_resource type="Texture2D" uid="uid://hq5ney3p4f26" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/24-Attack 1/Attack 1 02.png" id="55_11yus"]
+[ext_resource type="Texture2D" uid="uid://bl85jjd0xjsby" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/24-Attack 1/Attack 1 03.png" id="56_b6ruc"]
+[ext_resource type="Texture2D" uid="uid://owjn67l8ip55" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/25-Attack 2/Attack 2 01.png" id="57_155or"]
+[ext_resource type="Texture2D" uid="uid://oof5ghrif368" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/25-Attack 2/Attack 2 02.png" id="58_vtx2l"]
+[ext_resource type="Texture2D" uid="uid://b46afc87kaxux" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/25-Attack 2/Attack 2 03.png" id="59_63lxy"]
+[ext_resource type="Texture2D" uid="uid://dmnh2jtsxl3ho" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/26-Attack 3/Attack 3 01.png" id="60_fjhjs"]
+[ext_resource type="Texture2D" uid="uid://7srox11redpn" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/26-Attack 3/Attack 3 02.png" id="61_bfu41"]
+[ext_resource type="Texture2D" uid="uid://cpms71axl660i" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/26-Attack 3/Attack 3 03.png" id="62_r4ag1"]
+[ext_resource type="Script" uid="uid://dtfld77ujuwmg" path="res://scripts/player/states/player_attack_state.gd" id="71_xrs0c"]
+[ext_resource type="AudioStream" uid="uid://dw2ikg6chdx6d" path="res://assets/sfx/Gameplay/4. Impact/Slash_1.wav" id="72_xljpf"]
+[ext_resource type="PackedScene" uid="uid://qvryyspmlyo6" path="res://scenes/crabby.tscn" id="75_xljpf"]
+[ext_resource type="Texture2D" uid="uid://ccg2t7eknhnwv" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Fall 01.png" id="79_vny5k"]
+[ext_resource type="Texture2D" uid="uid://c3syrjvia4h1k" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Fall 02.png" id="80_8lcmr"]
+[ext_resource type="Texture2D" uid="uid://ckrdqfs4qpif2" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Fall 03.png" id="81_ga3rw"]
+[ext_resource type="Texture2D" uid="uid://bqpvfsw5ask07" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Fall 04.png" id="82_f5chs"]
+[ext_resource type="Texture2D" uid="uid://cy2yaoaed3y5i" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Fall 05.png" id="83_eh25q"]
+[ext_resource type="Texture2D" uid="uid://cibw2yo4diqm5" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Jump 01.png" id="84_joh2r"]
+[ext_resource type="Texture2D" uid="uid://d02ukkjbeyllv" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Jump 02.png" id="85_yton5"]
+[ext_resource type="Texture2D" uid="uid://bln1gc2vkwxdw" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Jump 03.png" id="86_4ahvx"]
+[ext_resource type="Texture2D" uid="uid://djdw4sx5khf0s" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Jump 04.png" id="87_2cr71"]
+[ext_resource type="Texture2D" uid="uid://cfw0b40ow0ygd" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Jump 05.png" id="88_1hbcg"]
+[ext_resource type="Script" uid="uid://do7hpmtuihelq" path="res://scripts/player/states/player_hit_state.gd" id="89_6nfnn"]
+[ext_resource type="Texture2D" uid="uid://b4lqkoh02vrn6" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Jump 06.png" id="89_m4o51"]
+[ext_resource type="Script" uid="uid://dxisjvakix3gx" path="res://scripts/player/states/player_dead_state.gd" id="90_4ue30"]
+[ext_resource type="Texture2D" uid="uid://b3vrii306kiqk" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Run 01.png" id="90_jp61a"]
+[ext_resource type="Texture2D" uid="uid://neooce3psign" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Run 02.png" id="91_esrwe"]
+[ext_resource type="Texture2D" uid="uid://ctc8upvebcfln" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Run 03.png" id="92_4b36k"]
+[ext_resource type="Texture2D" uid="uid://dwghvpdh20uo8" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead In 01.png" id="92_akjxb"]
+[ext_resource type="Texture2D" uid="uid://drkjy2ff3su76" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Run 04.png" id="93_1v8b0"]
+[ext_resource type="Texture2D" uid="uid://c06xnnjpn31uy" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead In 02.png" id="93_vrx01"]
+[ext_resource type="Texture2D" uid="uid://baqveey8mjrbr" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead In 03.png" id="94_1uevf"]
+[ext_resource type="Texture2D" uid="uid://ctojpio6ovbk0" path="res://assets/captain/The Crusty Crew/Sprites/Dust Particles/Run 05.png" id="94_683hg"]
+[ext_resource type="Texture2D" uid="uid://bqhswpp7bcbvi" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead Out 01.png" id="95_tc087"]
+[ext_resource type="Texture2D" uid="uid://bd52qle0xr1u4" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead Out 02.png" id="96_73205"]
+[ext_resource type="PackedScene" uid="uid://c8nq73gpolohp" path="res://scenes/cannon.tscn" id="115_8lcmr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dgi5k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_fv21b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tel4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qkpxi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5q0nq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dp3eg"]
+texture = ExtResource("1_muem4")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0/terrains_peering_bit/right_side = 0
+1:0/0/terrains_peering_bit/bottom_right_corner = 0
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/bottom_left_corner = 0
+1:0/0/terrains_peering_bit/left_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:0/0/terrains_peering_bit/bottom_side = 0
+2:0/0/terrains_peering_bit/bottom_left_corner = 0
+2:0/0/terrains_peering_bit/left_side = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/terrain = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:0/0/terrains_peering_bit/bottom_side = 0
+6:0/0 = 0
+6:0/0/terrain_set = 0
+6:0/0/terrain = 0
+6:0/0/terrains_peering_bit/right_side = 0
+6:0/0/terrains_peering_bit/bottom_side = 0
+6:0/0/terrains_peering_bit/bottom_left_corner = 0
+6:0/0/terrains_peering_bit/left_side = 0
+6:0/0/terrains_peering_bit/top_left_corner = 0
+6:0/0/terrains_peering_bit/top_side = 0
+6:0/0/terrains_peering_bit/top_right_corner = 0
+7:0/0 = 0
+7:0/0/terrain_set = 0
+7:0/0/terrain = 0
+7:0/0/terrains_peering_bit/right_side = 0
+7:0/0/terrains_peering_bit/bottom_right_corner = 0
+7:0/0/terrains_peering_bit/bottom_side = 0
+7:0/0/terrains_peering_bit/left_side = 0
+7:0/0/terrains_peering_bit/top_left_corner = 0
+7:0/0/terrains_peering_bit/top_side = 0
+7:0/0/terrains_peering_bit/top_right_corner = 0
+9:0/0 = 0
+9:0/0/terrain_set = 0
+9:0/0/terrain = 0
+9:0/0/terrains_peering_bit/right_side = 0
+9:0/0/terrains_peering_bit/bottom_right_corner = 0
+9:0/0/terrains_peering_bit/bottom_side = 0
+9:0/0/terrains_peering_bit/bottom_left_corner = 0
+9:0/0/terrains_peering_bit/left_side = 0
+9:0/0/terrains_peering_bit/top_side = 0
+10:0/0 = 0
+10:0/0/terrain_set = 0
+10:0/0/terrain = 0
+10:0/0/terrains_peering_bit/right_side = 0
+10:0/0/terrains_peering_bit/bottom_side = 0
+10:0/0/terrains_peering_bit/bottom_left_corner = 0
+10:0/0/terrains_peering_bit/left_side = 0
+10:0/0/terrains_peering_bit/top_left_corner = 0
+10:0/0/terrains_peering_bit/top_side = 0
+12:0/0 = 0
+12:0/0/terrain_set = 0
+12:0/0/terrain = 0
+12:0/0/terrains_peering_bit/right_side = 0
+12:0/0/terrains_peering_bit/bottom_right_corner = 0
+12:0/0/terrains_peering_bit/bottom_side = 0
+12:0/0/terrains_peering_bit/left_side = 0
+12:0/0/terrains_peering_bit/top_side = 0
+13:0/0 = 0
+13:0/0/terrain_set = 0
+13:0/0/terrain = 0
+13:0/0/terrains_peering_bit/right_side = 0
+13:0/0/terrains_peering_bit/bottom_side = 0
+13:0/0/terrains_peering_bit/bottom_left_corner = 0
+13:0/0/terrains_peering_bit/left_side = 0
+13:0/0/terrains_peering_bit/top_side = 0
+15:0/0 = 0
+15:0/0/terrain_set = 0
+15:0/0/terrain = 0
+15:0/0/terrains_peering_bit/right_side = 0
+15:0/0/terrains_peering_bit/bottom_side = 0
+15:0/0/terrains_peering_bit/left_side = 0
+15:0/0/terrains_peering_bit/top_side = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0/terrains_peering_bit/right_side = 0
+0:1/0/terrains_peering_bit/bottom_right_corner = 0
+0:1/0/terrains_peering_bit/bottom_side = 0
+0:1/0/terrains_peering_bit/top_side = 0
+0:1/0/terrains_peering_bit/top_right_corner = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/terrains_peering_bit/right_side = 0
+1:1/0/terrains_peering_bit/bottom_right_corner = 0
+1:1/0/terrains_peering_bit/bottom_side = 0
+1:1/0/terrains_peering_bit/bottom_left_corner = 0
+1:1/0/terrains_peering_bit/left_side = 0
+1:1/0/terrains_peering_bit/top_left_corner = 0
+1:1/0/terrains_peering_bit/top_side = 0
+1:1/0/terrains_peering_bit/top_right_corner = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:1/0/terrains_peering_bit/bottom_side = 0
+2:1/0/terrains_peering_bit/bottom_left_corner = 0
+2:1/0/terrains_peering_bit/left_side = 0
+2:1/0/terrains_peering_bit/top_left_corner = 0
+2:1/0/terrains_peering_bit/top_side = 0
+4:1/0 = 0
+4:1/0/terrain_set = 0
+4:1/0/terrain = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:1/0/terrains_peering_bit/bottom_side = 0
+4:1/0/terrains_peering_bit/top_side = 0
+6:1/0 = 0
+6:1/0/terrain_set = 0
+6:1/0/terrain = 0
+6:1/0/terrains_peering_bit/right_side = 0
+6:1/0/terrains_peering_bit/bottom_right_corner = 0
+6:1/0/terrains_peering_bit/bottom_side = 0
+6:1/0/terrains_peering_bit/bottom_left_corner = 0
+6:1/0/terrains_peering_bit/left_side = 0
+6:1/0/terrains_peering_bit/top_left_corner = 0
+6:1/0/terrains_peering_bit/top_side = 0
+7:1/0 = 0
+7:1/0/terrain_set = 0
+7:1/0/terrain = 0
+7:1/0/terrains_peering_bit/right_side = 0
+7:1/0/terrains_peering_bit/bottom_right_corner = 0
+7:1/0/terrains_peering_bit/bottom_side = 0
+7:1/0/terrains_peering_bit/bottom_left_corner = 0
+7:1/0/terrains_peering_bit/left_side = 0
+7:1/0/terrains_peering_bit/top_side = 0
+7:1/0/terrains_peering_bit/top_right_corner = 0
+9:1/0 = 0
+9:1/0/terrain_set = 0
+9:1/0/terrain = 0
+9:1/0/terrains_peering_bit/right_side = 0
+9:1/0/terrains_peering_bit/bottom_right_corner = 0
+9:1/0/terrains_peering_bit/bottom_side = 0
+9:1/0/terrains_peering_bit/left_side = 0
+9:1/0/terrains_peering_bit/top_side = 0
+9:1/0/terrains_peering_bit/top_right_corner = 0
+10:1/0 = 0
+10:1/0/terrain_set = 0
+10:1/0/terrain = 0
+10:1/0/terrains_peering_bit/right_side = 0
+10:1/0/terrains_peering_bit/bottom_side = 0
+10:1/0/terrains_peering_bit/left_side = 0
+10:1/0/terrains_peering_bit/top_left_corner = 0
+10:1/0/terrains_peering_bit/top_side = 0
+10:1/0/terrains_peering_bit/top_right_corner = 0
+12:1/0 = 0
+12:1/0/terrain_set = 0
+12:1/0/terrain = 0
+12:1/0/terrains_peering_bit/right_side = 0
+12:1/0/terrains_peering_bit/bottom_side = 0
+12:1/0/terrains_peering_bit/left_side = 0
+12:1/0/terrains_peering_bit/top_side = 0
+12:1/0/terrains_peering_bit/top_right_corner = 0
+13:1/0 = 0
+13:1/0/terrain_set = 0
+13:1/0/terrain = 0
+13:1/0/terrains_peering_bit/right_side = 0
+13:1/0/terrains_peering_bit/bottom_side = 0
+13:1/0/terrains_peering_bit/left_side = 0
+13:1/0/terrains_peering_bit/top_left_corner = 0
+13:1/0/terrains_peering_bit/top_side = 0
+15:1/0 = 0
+15:1/0/terrain_set = 0
+15:1/0/terrain = 0
+15:1/0/terrains_peering_bit/right_side = 0
+15:1/0/terrains_peering_bit/bottom_side = 0
+15:1/0/terrains_peering_bit/bottom_left_corner = 0
+15:1/0/terrains_peering_bit/left_side = 0
+15:1/0/terrains_peering_bit/top_side = 0
+15:1/0/terrains_peering_bit/top_right_corner = 0
+16:1/0 = 0
+16:1/0/terrain_set = 0
+16:1/0/terrain = 0
+16:1/0/terrains_peering_bit/right_side = 0
+16:1/0/terrains_peering_bit/bottom_right_corner = 0
+16:1/0/terrains_peering_bit/bottom_side = 0
+16:1/0/terrains_peering_bit/left_side = 0
+16:1/0/terrains_peering_bit/top_left_corner = 0
+16:1/0/terrains_peering_bit/top_side = 0
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:2/0/terrains_peering_bit/right_side = 0
+0:2/0/terrains_peering_bit/top_side = 0
+0:2/0/terrains_peering_bit/top_right_corner = 0
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:2/0/terrains_peering_bit/right_side = 0
+1:2/0/terrains_peering_bit/left_side = 0
+1:2/0/terrains_peering_bit/top_left_corner = 0
+1:2/0/terrains_peering_bit/top_side = 0
+1:2/0/terrains_peering_bit/top_right_corner = 0
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:2/0/terrains_peering_bit/left_side = 0
+2:2/0/terrains_peering_bit/top_left_corner = 0
+2:2/0/terrains_peering_bit/top_side = 0
+4:2/0 = 0
+4:2/0/terrain_set = 0
+4:2/0/terrain = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:2/0/terrains_peering_bit/top_side = 0
+6:3/0 = 0
+6:3/0/terrain_set = 0
+6:3/0/terrain = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+6:3/0/terrains_peering_bit/right_side = 0
+6:3/0/terrains_peering_bit/bottom_side = 0
+6:3/0/terrains_peering_bit/top_side = 0
+6:3/0/terrains_peering_bit/top_right_corner = 0
+7:3/0 = 0
+7:3/0/terrain_set = 0
+7:3/0/terrain = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+7:3/0/terrains_peering_bit/bottom_side = 0
+7:3/0/terrains_peering_bit/left_side = 0
+7:3/0/terrains_peering_bit/top_left_corner = 0
+7:3/0/terrains_peering_bit/top_side = 0
+9:3/0 = 0
+9:3/0/terrain_set = 0
+9:3/0/terrain = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+9:3/0/terrains_peering_bit/right_side = 0
+9:3/0/terrains_peering_bit/bottom_side = 0
+9:3/0/terrains_peering_bit/bottom_left_corner = 0
+9:3/0/terrains_peering_bit/left_side = 0
+10:3/0 = 0
+10:3/0/terrain_set = 0
+10:3/0/terrain = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+10:3/0/terrains_peering_bit/right_side = 0
+10:3/0/terrains_peering_bit/bottom_right_corner = 0
+10:3/0/terrains_peering_bit/bottom_side = 0
+10:3/0/terrains_peering_bit/left_side = 0
+12:3/0 = 0
+12:3/0/terrain_set = 0
+12:3/0/terrain = 0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:3/0/terrains_peering_bit/right_side = 0
+12:3/0/terrains_peering_bit/bottom_right_corner = 0
+12:3/0/terrains_peering_bit/bottom_side = 0
+12:3/0/terrains_peering_bit/top_side = 0
+13:3/0 = 0
+13:3/0/terrain_set = 0
+13:3/0/terrain = 0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+13:3/0/terrains_peering_bit/right_side = 0
+13:3/0/terrains_peering_bit/bottom_right_corner = 0
+13:3/0/terrains_peering_bit/bottom_side = 0
+13:3/0/terrains_peering_bit/bottom_left_corner = 0
+13:3/0/terrains_peering_bit/left_side = 0
+15:3/0 = 0
+15:3/0/terrain_set = 0
+15:3/0/terrain = 0
+15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+15:3/0/terrains_peering_bit/right_side = 0
+15:3/0/terrains_peering_bit/bottom_side = 0
+16:3/0 = 0
+16:3/0/terrain_set = 0
+16:3/0/terrain = 0
+16:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+16:3/0/terrains_peering_bit/bottom_side = 0
+16:3/0/terrains_peering_bit/left_side = 0
+0:4/0 = 0
+0:4/0/terrain_set = 0
+0:4/0/terrain = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:4/0/terrains_peering_bit/right_side = 0
+0:4/0/terrains_peering_bit/left_side = 0
+1:4/0 = 0
+1:4/0/terrain_set = 0
+1:4/0/terrain = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:4/0/terrains_peering_bit/right_side = 0
+1:4/0/terrains_peering_bit/left_side = 0
+2:4/0 = 0
+2:4/0/terrain_set = 0
+2:4/0/terrain = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:4/0/terrains_peering_bit/right_side = 0
+2:4/0/terrains_peering_bit/left_side = 0
+4:4/0 = 0
+4:4/0/terrain_set = 0
+4:4/0/terrain = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:4/0/terrains_peering_bit/right_side = 0
+4:4/0/terrains_peering_bit/bottom_right_corner = 0
+4:4/0/terrains_peering_bit/bottom_side = 0
+4:4/0/terrains_peering_bit/bottom_left_corner = 0
+4:4/0/terrains_peering_bit/left_side = 0
+6:4/0 = 0
+6:4/0/terrain_set = 0
+6:4/0/terrain = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+6:4/0/terrains_peering_bit/right_side = 0
+6:4/0/terrains_peering_bit/bottom_right_corner = 0
+6:4/0/terrains_peering_bit/bottom_side = 0
+6:4/0/terrains_peering_bit/top_side = 0
+7:4/0 = 0
+7:4/0/terrain_set = 0
+7:4/0/terrain = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+7:4/0/terrains_peering_bit/bottom_side = 0
+7:4/0/terrains_peering_bit/bottom_left_corner = 0
+7:4/0/terrains_peering_bit/left_side = 0
+7:4/0/terrains_peering_bit/top_side = 0
+9:4/0 = 0
+9:4/0/terrain_set = 0
+9:4/0/terrain = 0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+9:4/0/terrains_peering_bit/right_side = 0
+9:4/0/terrains_peering_bit/left_side = 0
+9:4/0/terrains_peering_bit/top_left_corner = 0
+9:4/0/terrains_peering_bit/top_side = 0
+10:4/0 = 0
+10:4/0/terrain_set = 0
+10:4/0/terrain = 0
+10:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+10:4/0/terrains_peering_bit/right_side = 0
+10:4/0/terrains_peering_bit/left_side = 0
+10:4/0/terrains_peering_bit/top_side = 0
+10:4/0/terrains_peering_bit/top_right_corner = 0
+12:4/0 = 0
+12:4/0/terrain_set = 0
+12:4/0/terrain = 0
+12:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:4/0/terrains_peering_bit/right_side = 0
+12:4/0/terrains_peering_bit/left_side = 0
+12:4/0/terrains_peering_bit/top_side = 0
+13:4/0 = 0
+13:4/0/terrain_set = 0
+13:4/0/terrain = 0
+13:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+13:4/0/terrains_peering_bit/bottom_side = 0
+13:4/0/terrains_peering_bit/left_side = 0
+13:4/0/terrains_peering_bit/top_side = 0
+15:4/0 = 0
+15:4/0/terrain_set = 0
+15:4/0/terrain = 0
+15:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+15:4/0/terrains_peering_bit/right_side = 0
+15:4/0/terrains_peering_bit/top_side = 0
+16:4/0 = 0
+16:4/0/terrain_set = 0
+16:4/0/terrain = 0
+16:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+16:4/0/terrains_peering_bit/left_side = 0
+16:4/0/terrains_peering_bit/top_side = 0
+
+[sub_resource type="TileSet" id="TileSet_0ld40"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 2
+physics_layer_0/collision_mask = 0
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Palm Tree Island Ground"
+terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+sources/0 = SubResource("TileSetAtlasSource_dp3eg")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_85g3d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_kjtvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_xrs0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_xljpf")
+}],
+"loop": false,
+"name": &"attack_1_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_j4bwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ksmap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ygd8o")
+}],
+"loop": false,
+"name": &"attack_2_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_2s0kr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xaipn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ndrjj")
+}],
+"loop": false,
+"name": &"attack_3_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_v0wtd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_sgvw8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_6nfnn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_4ue30")
+}],
+"loop": false,
+"name": &"dead_ground",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_v0wtd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_sgvw8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_6nfnn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_4ue30")
+}],
+"loop": false,
+"name": &"dead_ground_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_k42av")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gr8w0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_673bd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_akjxb")
+}],
+"loop": false,
+"name": &"dead_hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_k42av")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gr8w0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_673bd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_akjxb")
+}],
+"loop": false,
+"name": &"dead_hit_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_muem4")
+}],
+"loop": false,
+"name": &"fall",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_bjg73")
+}],
+"loop": false,
+"name": &"fall_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_vrx01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_1uevf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_tc087")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_73205")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_0tljd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_mgpkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_xmrkg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_wvlrk")
+}],
+"loop": false,
+"name": &"hit_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o5qli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tbgi4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tefeu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_o6xl0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tipki")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_bu4jf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_o7ddy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_0loja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ids8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_dnhof")
+}],
+"loop": true,
+"name": &"idle_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_dp3eg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0ld40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gqmmt")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_1v6qk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_augu2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_tm6hj")
+}],
+"loop": false,
+"name": &"jump_sword",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_yc10j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_jscy8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pm3ni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_y6deb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_og1vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2wyq8")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_kf5aa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_t5ykj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_e755i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_ro3en")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_od4ux")
+}],
+"loop": true,
+"name": &"run_sword",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v0wtd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("54_ih3m7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_11yus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_b6ruc")
+}],
+"loop": false,
+"name": &"effect_1",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("57_155or")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_vtx2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_63lxy")
+}],
+"loop": false,
+"name": &"effect_2",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("60_fjhjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_bfu41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_r4ag1")
+}],
+"loop": false,
+"name": &"effect_3",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xljpf"]
+size = Vector2(26, 27)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ow8of"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("79_vny5k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_8lcmr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_ga3rw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_f5chs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_eh25q")
+}],
+"loop": false,
+"name": &"fall",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("84_joh2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_yton5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_4ahvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_2cr71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_1hbcg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_m4o51")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("90_jp61a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_esrwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_4b36k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_1v8b0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_683hg")
+}],
+"loop": false,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0tljd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("92_akjxb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_vrx01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_1uevf")
+}],
+"loop": false,
+"name": &"dead_in",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("95_tc087")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_73205")
+}],
+"loop": false,
+"name": &"dead_out",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_muem4"]
+size = Vector2(14, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j4bwh"]
+size = Vector2(24, 29)
+
+[node name="Main" type="Node2D"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="BackgroundLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0, 1)
+
+[node name="Sky" type="Sprite2D" parent="ParallaxBackground/BackgroundLayer"]
+position = Vector2(0, -241)
+scale = Vector2(12, 8.53125)
+texture = ExtResource("1_2wyq8")
+centered = false
+
+[node name="Background" type="Sprite2D" parent="ParallaxBackground/BackgroundLayer"]
+position = Vector2(0, 31)
+texture = ExtResource("2_vxglm")
+centered = false
+
+[node name="Water" type="Sprite2D" parent="ParallaxBackground/BackgroundLayer"]
+position = Vector2(0, 158)
+scale = Vector2(12.03125, 1)
+texture = ExtResource("3_2f3dj")
+centered = false
+
+[node name="ReflectionLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.3, 1)
+
+[node name="water" type="AnimatedSprite2D" parent="ParallaxBackground/ReflectionLayer"]
+position = Vector2(203, 123)
+sprite_frames = SubResource("SpriteFrames_dgi5k")
+autoplay = "default"
+frame = 3
+frame_progress = 0.75000006
+
+[node name="SmallCloudsLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0, 1)
+motion_mirroring = Vector2(320, 0)
+script = ExtResource("8_qkpxi")
+speed = 10
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/SmallCloudsLayer"]
+position = Vector2(89, 58)
+texture = ExtResource("8_j8jky")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/SmallCloudsLayer"]
+position = Vector2(202, 66)
+texture = ExtResource("9_kmb1v")
+
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/SmallCloudsLayer"]
+position = Vector2(243, 17)
+texture = ExtResource("10_fuf3a")
+
+[node name="BigCloudsLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0, 1)
+motion_mirroring = Vector2(448, 0)
+script = ExtResource("8_qkpxi")
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/BigCloudsLayer"]
+position = Vector2(234, 68)
+texture = ExtResource("9_5q0nq")
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_0ld40")
+format = 2
+layer_0/tile_data = PackedInt32Array(327680, 786432, 3, 327681, 851968, 3, 327682, 65536, 0, 327683, 851968, 3, 327684, 851968, 3, 327685, 458752, 1, 327686, 65536, 1, 327687, 65536, 1, 327688, 65536, 1, 327689, 65536, 1, 327690, 65536, 1, 327691, 65536, 1, 393216, 0, 1, 458752, 0, 2, 458753, 65536, 2, 458754, 65536, 2, 393218, 65536, 1, 393217, 65536, 1, 393219, 65536, 1, 458755, 65536, 2, 458756, 65536, 2, 393220, 65536, 1, 393221, 65536, 1, 393222, 65536, 1, 393223, 65536, 1, 393224, 65536, 1, 393225, 65536, 1, 393226, 65536, 1, 393227, 65536, 1, 458760, 65536, 2, 458759, 65536, 2, 458758, 65536, 2, 458757, 65536, 2, 458761, 65536, 2, 458762, 65536, 2, 458763, 65536, 2, 327692, 65536, 1, 393228, 65536, 1, 458764, 65536, 2, 458765, 65536, 2, 393229, 65536, 1, 327693, 65536, 1, 262144, 262144, 1, 196608, 262144, 1, 131072, 262144, 0, 65559, 262144, 0, 131095, 262144, 2, 21, 262144, 0, -65517, 262144, 0, -131055, 262144, 0, -131057, 262144, 0, -196595, 262144, 0, -196597, 262144, 0, -65528, 262144, 0, 393230, 65536, 1, 458766, 65536, 2, 393231, 65536, 1, 458767, 65536, 2, 393232, 65536, 1, 458768, 65536, 2, 327694, 65536, 1, 327695, 65536, 1, 327696, 65536, 1, 262149, 0, 0, 262150, 458752, 1, 262151, 65536, 1, 262152, 65536, 1, 196614, 0, 0, 131079, 262144, 0, 196615, 589824, 0, 196616, 851968, 3, 262153, 65536, 1, 196617, 851968, 3, 262154, 65536, 1, 196618, 851968, 3, 262155, 65536, 1, 196619, 851968, 3, 262156, 65536, 1, 196621, 131072, 0, 262157, 393216, 1, 196620, 851968, 3, 262158, 851968, 3, 262159, 262144, 4, 262160, 851968, 3, 262161, 851968, 3, 327697, 65536, 1, 393233, 65536, 1, 458769, 65536, 2, 262162, 65536, 0, 327698, 65536, 1, 393234, 65536, 1, 458770, 65536, 2, 262163, 851968, 3, 327699, 65536, 1, 393235, 65536, 1, 458771, 65536, 2, 262164, 262144, 4, 327700, 65536, 1, 393236, 65536, 1, 458772, 65536, 2, 262165, 65536, 0, 327701, 65536, 1, 393237, 65536, 1, 458773, 65536, 2, 262166, 131072, 0, 327702, 131072, 1, 393238, 131072, 1, 458774, 131072, 2)
+
+[node name="Coins" type="Node2D" parent="."]
+
+[node name="GoldCoin" parent="Coins" instance=ExtResource("14_kmb1v")]
+position = Vector2(390, 79)
+
+[node name="GoldCoin2" parent="Coins" instance=ExtResource("14_kmb1v")]
+position = Vector2(620, 103)
+
+[node name="GoldCoin3" parent="Coins" instance=ExtResource("14_kmb1v")]
+position = Vector2(271, -49)
+
+[node name="GoldCoin4" parent="Coins" instance=ExtResource("14_kmb1v")]
+position = Vector2(15, 52)
+
+[node name="GoldCoin5" parent="Coins" instance=ExtResource("14_kmb1v")]
+position = Vector2(563, -88)
+
+[node name="GoldCoin6" parent="Coins" instance=ExtResource("14_kmb1v")]
+position = Vector2(532, 100)
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(465, 116)
+collision_mask = 2
+script = ExtResource("1_jbj1t")
+metadata/_edit_group_ = true
+
+[node name="ComboTimer" type="Timer" parent="Player"]
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
+sprite_frames = SubResource("SpriteFrames_85g3d")
+animation = &"run"
+autoplay = "idle"
+
+[node name="SwordEffect" type="AnimatedSprite2D" parent="Player"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_v0wtd")
+animation = &"effect_2"
+frame = 2
+frame_progress = 1.0
+
+[node name="AttackHitbox" type="Area2D" parent="Player/SwordEffect" groups=["player_attack"]]
+collision_layer = 8
+collision_mask = 4
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/SwordEffect/AttackHitbox"]
+position = Vector2(8, -2.5)
+shape = SubResource("RectangleShape2D_xljpf")
+disabled = true
+
+[node name="DustParticles" type="AnimatedSprite2D" parent="Player"]
+sprite_frames = SubResource("SpriteFrames_ow8of")
+animation = &"run"
+
+[node name="DialogueSprite" type="AnimatedSprite2D" parent="Player"]
+position = Vector2(0, -15)
+sprite_frames = SubResource("SpriteFrames_0tljd")
+animation = &"dead_out"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_muem4")
+
+[node name="HurtBox" type="Area2D" parent="Player"]
+collision_mask = 48
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/HurtBox"]
+position = Vector2(0, -2.5)
+shape = SubResource("RectangleShape2D_j4bwh")
+
+[node name="FSM" type="Node" parent="Player"]
+script = ExtResource("18_jscy8")
+
+[node name="Idle" type="Node" parent="Player/FSM"]
+script = ExtResource("18_dp3eg")
+
+[node name="Run" type="Node" parent="Player/FSM"]
+script = ExtResource("19_0ld40")
+
+[node name="FootstepsSFX" type="AudioStreamPlayer" parent="Player/FSM/Run"]
+stream = ExtResource("48_0loja")
+bus = &"SFX"
+
+[node name="FootstepsTimer" type="Timer" parent="Player/FSM/Run"]
+wait_time = 0.3
+
+[node name="Jump" type="Node" parent="Player/FSM"]
+script = ExtResource("20_gqmmt")
+
+[node name="JumpSFX" type="AudioStreamPlayer" parent="Player/FSM/Jump"]
+stream = ExtResource("49_bu4jf")
+bus = &"SFX"
+
+[node name="Fall" type="Node" parent="Player/FSM"]
+script = ExtResource("21_yc10j")
+
+[node name="CoyoteTimer" type="Timer" parent="Player/FSM/Fall"]
+process_callback = 0
+wait_time = 0.1
+one_shot = true
+
+[node name="LandingSFX" type="AudioStreamPlayer" parent="Player/FSM/Fall"]
+stream = ExtResource("51_o7ddy")
+bus = &"SFX"
+
+[node name="Attack" type="Node" parent="Player/FSM"]
+script = ExtResource("71_xrs0c")
+
+[node name="AttackSFX" type="AudioStreamPlayer" parent="Player/FSM/Attack"]
+stream = ExtResource("72_xljpf")
+bus = &"SFX"
+
+[node name="Hit" type="Node" parent="Player/FSM"]
+script = ExtResource("89_6nfnn")
+
+[node name="HitSFX" type="AudioStreamPlayer" parent="Player/FSM/Hit"]
+stream = ExtResource("72_xljpf")
+bus = &"SFX"
+
+[node name="Dead" type="Node" parent="Player/FSM"]
+script = ExtResource("90_4ue30")
+
+[node name="DeadSFX" type="AudioStreamPlayer" parent="Player/FSM/Dead"]
+stream = ExtResource("72_xljpf")
+bus = &"SFX"
+
+[node name="InputHandler" type="Node" parent="Player"]
+script = ExtResource("23_pm3ni")
+
+[node name="JumpBufferTimer" type="Timer" parent="Player/InputHandler"]
+process_callback = 0
+wait_time = 0.1
+one_shot = true
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+limit_left = 0
+limit_bottom = 180
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="InvulnerabilityTimer" type="Timer" parent="Player"]
+one_shot = true
+
+[node name="Sword" parent="." instance=ExtResource("51_xhfw6")]
+position = Vector2(491, 121)
+
+[node name="Crabbies" type="Node" parent="."]
+
+[node name="Crabby" parent="Crabbies" instance=ExtResource("75_xljpf")]
+position = Vector2(586, 116)
+
+[node name="Traps" type="Node" parent="."]
+
+[node name="Cannon" parent="Traps" instance=ExtResource("115_8lcmr")]
+position = Vector2(432, 83)
+
+[node name="Cannon2" parent="Traps" instance=ExtResource("115_8lcmr")]
+position = Vector2(378, 83)
+
+[node name="Cannon3" parent="Traps" instance=ExtResource("115_8lcmr")]
+position = Vector2(316, 83)
+
+[connection signal="timeout" from="Player/FSM/Run/FootstepsTimer" to="Player/FSM/Run" method="_on_footsteps_timer_timeout"]

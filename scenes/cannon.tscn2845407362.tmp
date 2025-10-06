@@ -1,0 +1,159 @@
+[gd_scene load_steps=27 format=3 uid="uid://c8nq73gpolohp"]
+
+[ext_resource type="Script" uid="uid://nvskfovhpb01" path="res://scripts/cannon/cannon.gd" id="1_8ssa1"]
+[ext_resource type="Script" uid="uid://b0j8ssmi2ir5f" path="res://scripts/fsm/fsm.gd" id="1_xuqfy"]
+[ext_resource type="Texture2D" uid="uid://cfokc277rjmdr" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Destroyed/1.png" id="2_yaj4g"]
+[ext_resource type="Script" uid="uid://cgm0fchpnfsn7" path="res://scripts/cannon/states/cannon_idle_state.gd" id="3_5saov"]
+[ext_resource type="Texture2D" uid="uid://b66535trtcx8v" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Destroyed/2.png" id="3_edsmq"]
+[ext_resource type="Script" uid="uid://bvkirun8f2paa" path="res://scripts/cannon/states/cannon_fire_state.gd" id="4_uvlre"]
+[ext_resource type="Texture2D" uid="uid://dvxnlpbj46kad" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Destroyed/3.png" id="4_v8lec"]
+[ext_resource type="Script" uid="uid://cuglnkfwvleum" path="res://scripts/cannon/states/cannon_hit_state.gd" id="5_ogt75"]
+[ext_resource type="Texture2D" uid="uid://c28fyfetia2o3" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Destroyed/4.png" id="5_tsoy7"]
+[ext_resource type="Script" uid="uid://b4rdff3xk2y23" path="res://scripts/cannon/states/cannon_destroyed_state.gd" id="6_4a4je"]
+[ext_resource type="Texture2D" uid="uid://4p1bdeggkt1h" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Fire/1.png" id="6_og6wj"]
+[ext_resource type="Texture2D" uid="uid://bcyffe3rjaqua" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Fire/2.png" id="7_3r3pa"]
+[ext_resource type="AudioStream" uid="uid://da4hobrydqcum" path="res://assets/sfx/Gameplay/6. Bullets & Powerups/Bullet_9.wav" id="7_ediu4"]
+[ext_resource type="Texture2D" uid="uid://cyh5sl0wvbt2i" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Fire/3.png" id="8_0gjh1"]
+[ext_resource type="Texture2D" uid="uid://dkj3w2lr3thdf" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Fire/4.png" id="9_ruwaq"]
+[ext_resource type="Texture2D" uid="uid://i12vyiriilgf" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Fire/5.png" id="10_0ceo5"]
+[ext_resource type="Texture2D" uid="uid://0sk8owb07kj4" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Fire/6.png" id="11_4y2rs"]
+[ext_resource type="Texture2D" uid="uid://bepqlnlspr7ih" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Hit/1.png" id="12_xyo5e"]
+[ext_resource type="Texture2D" uid="uid://cqgkq5yoic462" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Hit/2.png" id="13_ioe3i"]
+[ext_resource type="Texture2D" uid="uid://baa4ai81xp1yi" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Hit/3.png" id="14_td0p0"]
+[ext_resource type="Texture2D" uid="uid://dcrh81lgokvi5" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Hit/4.png" id="15_rx57p"]
+[ext_resource type="Texture2D" uid="uid://0rjj02q4xpas" path="res://assets/captain/Shooter Traps/Sprites/Cannon/Cannon Idle/1.png" id="16_ppg8m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pxhkx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_yaj4g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_edsmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v8lec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tsoy7")
+}],
+"loop": false,
+"name": &"destroyed",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_og6wj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3r3pa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0gjh1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ruwaq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0ceo5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_4y2rs")
+}],
+"loop": false,
+"name": &"fire",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_xyo5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ioe3i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_td0p0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_rx57p")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_ppg8m")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1ykot"]
+size = Vector2(30, 23)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bycye"]
+size = Vector2(114, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gh71k"]
+size = Vector2(30, 23)
+
+[node name="Cannon" type="CharacterBody2D"]
+collision_layer = 32
+collision_mask = 2
+script = ExtResource("1_8ssa1")
+initial_direction = null
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_pxhkx")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_1ykot")
+
+[node name="FSM" type="Node" parent="."]
+script = ExtResource("1_xuqfy")
+
+[node name="Idle" type="Node" parent="FSM"]
+script = ExtResource("3_5saov")
+
+[node name="Fire" type="Node" parent="FSM"]
+script = ExtResource("4_uvlre")
+
+[node name="Hit" type="Node" parent="FSM"]
+script = ExtResource("5_ogt75")
+
+[node name="Destroyed" type="Node" parent="FSM"]
+script = ExtResource("6_4a4je")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+position = Vector2(-47, 0)
+shape = SubResource("RectangleShape2D_bycye")
+
+[node name="HurtBox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 8
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_gh71k")
+
+[node name="Muzzle" type="Marker2D" parent="."]
+
+[node name="FireSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_ediu4")
+bus = &"SFX"
+
+[node name="DestroyedSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_ediu4")
+bus = &"SFX"

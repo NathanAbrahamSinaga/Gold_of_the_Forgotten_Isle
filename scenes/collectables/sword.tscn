@@ -1,0 +1,67 @@
+[gd_scene load_steps=13 format=3 uid="uid://s8ps7uagvptu"]
+
+[ext_resource type="Script" uid="uid://daw147rqwilmc" path="res://scripts/collectable/sword.gd" id="1_pgleb"]
+[ext_resource type="Texture2D" uid="uid://chlsmsf6ou606" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 01.png" id="2_d2e65"]
+[ext_resource type="Texture2D" uid="uid://do3ic4kfs2qd8" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 02.png" id="3_5tq40"]
+[ext_resource type="Texture2D" uid="uid://cab7qmeddtg52" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 03.png" id="4_5s1pd"]
+[ext_resource type="Texture2D" uid="uid://bprey7ic6b0k5" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 04.png" id="5_hrcy1"]
+[ext_resource type="Texture2D" uid="uid://c65wp51ojd3vx" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 05.png" id="6_bivm1"]
+[ext_resource type="Texture2D" uid="uid://5nn33jeloiok" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 06.png" id="7_dcs8m"]
+[ext_resource type="Texture2D" uid="uid://b7xspf31qlc2o" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 07.png" id="8_1sco2"]
+[ext_resource type="Texture2D" uid="uid://bwfgd2qcfd1nl" path="res://assets/captain/Captain Clown Nose/Sprites/Captain Clown Nose/Sword/21-Sword Idle/Sword Idle 08.png" id="9_fl7h8"]
+[ext_resource type="AudioStream" uid="uid://qq0gldh8i5ab" path="res://assets/sfx/Gameplay/6. Bullets & Powerups/Powerup_4.wav" id="10_d2e65"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0loja"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_d2e65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5tq40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5s1pd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hrcy1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bivm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dcs8m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1sco2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_fl7h8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ids8r"]
+size = Vector2(19, 5)
+
+[node name="Sword" type="Area2D"]
+collision_layer = 0
+script = ExtResource("1_pgleb")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_0loja")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_ids8r")
+
+[node name="PickupSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_d2e65")
+bus = &"SFX"
+
+[connection signal="body_entered" from="." to="." method="_on_player_entered"]
+[connection signal="finished" from="PickupSFX" to="." method="_on_pickup_sfx_finished"]

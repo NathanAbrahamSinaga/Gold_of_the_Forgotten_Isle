@@ -1,0 +1,364 @@
+[gd_scene load_steps=65 format=3 uid="uid://qvryyspmlyo6"]
+
+[ext_resource type="Script" uid="uid://dc5khcnwk37o5" path="res://scripts/crabby/crabby.gd" id="1_2sbtr"]
+[ext_resource type="Texture2D" uid="uid://dhqlitnu7nynv" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 01.png" id="1_65u1r"]
+[ext_resource type="Texture2D" uid="uid://cayux0gbtgudl" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 02.png" id="2_2sbtr"]
+[ext_resource type="Texture2D" uid="uid://dyo1vsgtjdu8" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/06-Anticipation/Anticipation 01.png" id="2_2xeco"]
+[ext_resource type="Texture2D" uid="uid://1eek0dwl4ix" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 01.png" id="2_t00qa"]
+[ext_resource type="Texture2D" uid="uid://cfy8nhsabtot1" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/10-Dead Ground/Dead Ground 01.png" id="2_u8e4y"]
+[ext_resource type="Texture2D" uid="uid://br7137xcmc2ah" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 02.png" id="3_5wjgv"]
+[ext_resource type="Texture2D" uid="uid://d4d00bw4cm0bq" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/10-Dead Ground/Dead Ground 02.png" id="3_drbx1"]
+[ext_resource type="Texture2D" uid="uid://dppkk0k3fhvvc" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/06-Anticipation/Anticipation 02.png" id="3_y8dyj"]
+[ext_resource type="Texture2D" uid="uid://bgk1c6fsoyidd" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 03.png" id="3_ydsuc"]
+[ext_resource type="Texture2D" uid="uid://dwn64wp0lb3x8" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/06-Anticipation/Anticipation 03.png" id="4_2l3l5"]
+[ext_resource type="Texture2D" uid="uid://bfco3k1cdskyy" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 04.png" id="4_avpq7"]
+[ext_resource type="Texture2D" uid="uid://bi66okasolxu1" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/10-Dead Ground/Dead Ground 03.png" id="4_dea6i"]
+[ext_resource type="Texture2D" uid="uid://dy5nijr5ypo" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 03.png" id="4_mhvu8"]
+[ext_resource type="Texture2D" uid="uid://25b2tw0120or" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/10-Dead Ground/Dead Ground 04.png" id="5_27pk7"]
+[ext_resource type="Texture2D" uid="uid://x6remi5f8twc" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 04.png" id="5_j5gei"]
+[ext_resource type="Texture2D" uid="uid://ds0i8eek8ssu4" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 05.png" id="5_l6gka"]
+[ext_resource type="Texture2D" uid="uid://bukv1vohqyitd" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/09-Dead Hit/Dead Hit 01.png" id="6_t00qa"]
+[ext_resource type="Texture2D" uid="uid://clq47oiqkffbl" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 06.png" id="6_viet0"]
+[ext_resource type="Texture2D" uid="uid://bylgmrrld3i5u" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/09-Dead Hit/Dead Hit 02.png" id="7_5wjgv"]
+[ext_resource type="Texture2D" uid="uid://3reneybvuyjn" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 07.png" id="7_qc64y"]
+[ext_resource type="Texture2D" uid="uid://5g6d5j1wdhul" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 08.png" id="8_aswkq"]
+[ext_resource type="Texture2D" uid="uid://bkcaysgfyy40k" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/09-Dead Hit/Dead Hit 03.png" id="8_mhvu8"]
+[ext_resource type="Texture2D" uid="uid://c6vfjaq70y3hi" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 09.png" id="9_0q1ql"]
+[ext_resource type="Texture2D" uid="uid://b160wqef5kcou" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/09-Dead Hit/Dead Hit 04.png" id="9_j5gei"]
+[ext_resource type="Texture2D" uid="uid://ckf2rp45ow471" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/08-Hit/Hit 01.png" id="10_7siam"]
+[ext_resource type="Texture2D" uid="uid://bb8e2fhr8pt3t" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/08-Hit/Hit 02.png" id="11_2xeco"]
+[ext_resource type="Texture2D" uid="uid://cj3nh0pr6i0t8" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/02-Run/Run 01.png" id="11_thckp"]
+[ext_resource type="Script" uid="uid://b0j8ssmi2ir5f" path="res://scripts/fsm/fsm.gd" id="11_ydsuc"]
+[ext_resource type="Script" uid="uid://1yjfiqxdtpan" path="res://scripts/crabby/states/crabby_idle_state.gd" id="12_avpq7"]
+[ext_resource type="Texture2D" uid="uid://cy2031fgm5sqr" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/02-Run/Run 02.png" id="12_u3yea"]
+[ext_resource type="Texture2D" uid="uid://b0w4lejlbnvnq" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/08-Hit/Hit 03.png" id="12_y8dyj"]
+[ext_resource type="Texture2D" uid="uid://dspw3fvkn4f8k" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/08-Hit/Hit 04.png" id="13_2l3l5"]
+[ext_resource type="Script" uid="uid://u6p2uiqmp1fc" path="res://scripts/crabby/states/crabby_run_state.gd" id="13_l6gka"]
+[ext_resource type="Texture2D" uid="uid://brnxwpqwy8w16" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/02-Run/Run 03.png" id="13_oiymy"]
+[ext_resource type="Texture2D" uid="uid://3y31nx5ax0ks" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/02-Run/Run 04.png" id="14_gh1pf"]
+[ext_resource type="Texture2D" uid="uid://c0fayqjxl4nt" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/02-Run/Run 05.png" id="15_hjgod"]
+[ext_resource type="Texture2D" uid="uid://t76kss10k3ou" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/02-Run/Run 06.png" id="16_kdjfx"]
+[ext_resource type="Script" uid="uid://dmyfwuobp3tjp" path="res://scripts/crabby/states/crabby_hit_state.gd" id="20_gh1pf"]
+[ext_resource type="Script" uid="uid://dg2srw6tlwp12" path="res://scripts/crabby/states/crabby_dead_hit_state.gd" id="21_hjgod"]
+[ext_resource type="Script" uid="uid://bs4hhsd8dc8fx" path="res://scripts/crabby/states/crabby_dead_ground_state.gd" id="22_kdjfx"]
+[ext_resource type="Script" uid="uid://mfc7ehd5ogko" path="res://scripts/crabby/states/crabby_attack_state.gd" id="37_5wjgv"]
+[ext_resource type="Script" uid="uid://d0qwus8fdloso" path="res://scripts/crabby/states/crabby_retreat_state.gd" id="40_mhvu8"]
+[ext_resource type="Script" uid="uid://cc6lkl4h5dbui" path="res://scripts/crabby/states/crabby_anticipation_state.gd" id="44_y8dyj"]
+[ext_resource type="Texture2D" uid="uid://dgnfgi001lxju" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/11-Attack Effect/Attack Effect 01.png" id="45_8fsc6"]
+[ext_resource type="Texture2D" uid="uid://bg6eb7i2avuou" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/11-Attack Effect/Attack Effect 02.png" id="46_6cb57"]
+[ext_resource type="Texture2D" uid="uid://ct563jg5u4jwj" path="res://assets/captain/The Crusty Crew/Sprites/Crabby/11-Attack Effect/Attack Effect 03.png" id="47_tngdb"]
+[ext_resource type="Texture2D" uid="uid://dwghvpdh20uo8" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead In 01.png" id="48_ehito"]
+[ext_resource type="Texture2D" uid="uid://c06xnnjpn31uy" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead In 02.png" id="49_cdp0m"]
+[ext_resource type="Texture2D" uid="uid://baqveey8mjrbr" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead In 03.png" id="50_k63qc"]
+[ext_resource type="Texture2D" uid="uid://bqhswpp7bcbvi" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead Out 01.png" id="51_nog24"]
+[ext_resource type="Texture2D" uid="uid://bd52qle0xr1u4" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Dead/Dead Out 02.png" id="52_guhym"]
+[ext_resource type="Texture2D" uid="uid://bya8yfro711lc" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Exclamation/Exclamation In 01.png" id="53_egt0u"]
+[ext_resource type="Texture2D" uid="uid://cp1yf5n2ui6ac" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Exclamation/Exclamation In 02.png" id="54_71vub"]
+[ext_resource type="Texture2D" uid="uid://ruiodufqnyaf" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Exclamation/Exclamation In 03.png" id="55_jjh5y"]
+[ext_resource type="Texture2D" uid="uid://blx5une5gr05i" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Exclamation/Exclamation Out 01.png" id="56_0pcaf"]
+[ext_resource type="Texture2D" uid="uid://cly1lk4dkiw2p" path="res://assets/captain/The Crusty Crew/Sprites/Dialogue/Exclamation/Exclamation Out 02.png" id="57_a12ws"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sgvw8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_2xeco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y8dyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2l3l5")
+}],
+"loop": false,
+"name": &"anticipation",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_t00qa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5wjgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mhvu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_j5gei")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_u8e4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_drbx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dea6i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_27pk7")
+}],
+"loop": false,
+"name": &"dead_ground",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_t00qa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5wjgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mhvu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_j5gei")
+}],
+"loop": false,
+"name": &"dead_hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_7siam")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_2xeco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8dyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_2l3l5")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_65u1r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2sbtr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ydsuc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_avpq7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_l6gka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_viet0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qc64y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_aswkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0q1ql")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_thckp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_u3yea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_oiymy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gh1pf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_hjgod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kdjfx")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6nfnn"]
+size = Vector2(20, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_thckp"]
+size = Vector2(31, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7siam"]
+size = Vector2(39.2, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2xeco"]
+size = Vector2(57, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aqiol"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("45_8fsc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_6cb57")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_tngdb")
+}],
+"loop": false,
+"name": &"attack_effect",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kyp1f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48_ehito")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_cdp0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_k63qc")
+}],
+"loop": false,
+"name": &"dead_in",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("51_nog24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_guhym")
+}],
+"loop": false,
+"name": &"dead_out",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("53_egt0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_71vub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_jjh5y")
+}],
+"loop": false,
+"name": &"exclamation_in",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("56_0pcaf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_a12ws")
+}],
+"loop": false,
+"name": &"exclamation_out",
+"speed": 10.0
+}]
+
+[node name="Crabby" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_2sbtr")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_sgvw8")
+animation = &"anticipation"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_6nfnn")
+
+[node name="FSM" type="Node" parent="."]
+script = ExtResource("11_ydsuc")
+metadata/_custom_type_script = "uid://b0j8ssmi2ir5f"
+
+[node name="Idle" type="Node" parent="FSM"]
+script = ExtResource("12_avpq7")
+
+[node name="Run" type="Node" parent="FSM"]
+script = ExtResource("13_l6gka")
+
+[node name="Hit" type="Node" parent="FSM"]
+script = ExtResource("20_gh1pf")
+
+[node name="Attack" type="Node" parent="FSM"]
+script = ExtResource("37_5wjgv")
+
+[node name="DeadHit" type="Node" parent="FSM"]
+script = ExtResource("21_hjgod")
+
+[node name="DeadGround" type="Node" parent="FSM"]
+script = ExtResource("22_kdjfx")
+
+[node name="Retreat" type="Node" parent="FSM"]
+script = ExtResource("40_mhvu8")
+
+[node name="Anticipation" type="Node" parent="FSM"]
+script = ExtResource("44_y8dyj")
+
+[node name="LedgeDetector" type="RayCast2D" parent="."]
+position = Vector2(12, 0)
+target_position = Vector2(0, 25)
+collision_mask = 2
+
+[node name="HurtBox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 8
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+position = Vector2(5.5, 1)
+shape = SubResource("RectangleShape2D_thckp")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 16
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+position = Vector2(-4.7683716e-06, 2.5)
+scale = Vector2(5, 1)
+shape = SubResource("RectangleShape2D_7siam")
+
+[node name="AttackArea" type="Area2D" parent="."]
+collision_layer = 16
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_2xeco")
+
+[node name="AttackEffect" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_aqiol")
+animation = &"attack_effect"
+
+[node name="DialogueSprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -20)
+sprite_frames = SubResource("SpriteFrames_kyp1f")
+animation = &"dead_in"
