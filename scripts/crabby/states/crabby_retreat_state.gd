@@ -8,6 +8,11 @@ var facing_direction = 1
 var move_direction = -1
 
 func enter():
+	# Pastikan hurtbox selalu aktif saat mundur.
+	if object.hurtbox:
+		object.hurtbox.monitoring = true
+		object.hurtbox.monitorable = true
+
 	play("run")
 	retreat_timer = 0.0
 	

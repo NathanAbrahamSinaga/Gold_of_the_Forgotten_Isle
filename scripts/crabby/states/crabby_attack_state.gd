@@ -8,6 +8,11 @@ var max_attack_duration = 1.0
 var damage_dealt = false
 
 func enter():
+	# Pastikan hurtbox selalu aktif saat akan menyerang.
+	if object.hurtbox:
+		object.hurtbox.monitoring = true
+		object.hurtbox.monitorable = true
+		
 	has_attacked = false
 	damage_dealt = false # Reset status damage setiap kali masuk state attack
 	attack_timer = 0.0
@@ -19,11 +24,6 @@ func enter():
 	print("═══ CRABBY ATTACK STATE ═══")
 	
 	show_attack_effect()
-	
-	# DIHAPUS: Logika timer untuk menyerang dihapus
-	# await get_tree().create_timer(0.3).timeout
-	# if object.fsm.current_state == "attack" and not damage_dealt:
-	# 	check_hit_player()
 
 func check_hit_player():
 	# Fungsi ini dipanggil saat frame yang tepat tercapai
@@ -37,7 +37,7 @@ func check_hit_player():
 		print("  Overlapping bodies count: ", overlapping_bodies.size())
 		
 		for body in overlapping_bodies:
-			print("    - Body: ", body.name, " Type: ", body.get_class())
+			print("     - Body: ", body.name, " Type: ", body.get_class())
 			if body is Player:
 				print("  ✓ PLAYER FOUND IN ATTACK RANGE!")
 				# Set damage_dealt menjadi true di sini agar damage hanya terjadi sekali

@@ -12,7 +12,8 @@ class_name Crabby
 @onready var attack_effect = $AttackEffect
 @onready var dialogue_sprite = $DialogueSprite
 @onready var dust_particles = $DustParticles
-@onready var invulnerability_timer = $InvulnerabilityTimer # BARU: Referensi ke Timer
+@onready var invulnerability_timer = $InvulnerabilityTimer
+@onready var off_screen_notifier = $OffScreenNotifier
 
 const SPEED = 40.0
 const CHASE_SPEED = 80.0
@@ -30,7 +31,10 @@ var contact_cooldown = 0.0
 const CONTACT_COOLDOWN_TIME = 0.5
 
 var is_exclamation_shown = false
-var is_invulnerable = false # BARU: Variabel status kebal
+var is_invulnerable = false
+var is_sinking = false
+
+var invulnerability_tween: Tween
 
 var direction = 1:
 	set(value):
@@ -43,6 +47,9 @@ var direction = 1:
 
 func _ready():
 	direction = 1
+	
+	# --- PERUBAHAN 1: Atur durasi timer kebal di sini ---
+	invulnerability_timer.wait_time = 2.0
 	
 	set_collision_layer_value(3, true)
 	set_collision_mask_value(1, false)
@@ -80,7 +87,8 @@ func _ready():
 		dust_particles.visible = false
 		dust_particles.animation_finished.connect(_on_dust_particles_animation_finished)
 
-	invulnerability_timer.timeout.connect(_on_invulnerability_timeout) # BARU: Sambungkan sinyal timer
+	invulnerability_timer.timeout.connect(_on_invulnerability_timeout)
+	off_screen_notifier.screen_exited.connect(_on_off_screen_notifier_screen_exited)
 		
 	await get_tree().process_frame
 	
@@ -89,6 +97,11 @@ func _ready():
 	fsm.change_state("run")
 
 func _physics_process(delta):
+	if is_sinking:
+		velocity.y = move_toward(velocity.y, TERMINAL_VELOCITY * 2, FALL_GRAVITY * 1.5 * delta)
+		move_and_slide()
+		return
+		
 	fsm._physics_update(delta)
 	
 	if contact_cooldown > 0:
@@ -103,11 +116,7 @@ func _physics_process(delta):
 
 func play_dust_effect():
 	if not dust_particles: return
-
-	# Atur posisi partikel debu agar sedikit lebih rendah dari pusat Crabby
 	dust_particles.position = Vector2(0, 3)
-	
-	# Membalik arah partikel debu agar berlawanan dengan arah Crabby
 	dust_particles.flip_h = not sprite.flip_h
 	dust_particles.play("run")
 	dust_particles.visible = true
@@ -118,7 +127,6 @@ func _on_dust_particles_animation_finished():
 
 func show_dialogue(type: String):
 	if not dialogue_sprite: return
-	
 	dialogue_sprite.visible = true
 	dialogue_sprite.flip_h = sprite.flip_h
 	dialogue_sprite.play(type + "_in")
@@ -132,37 +140,51 @@ func _on_dialogue_sprite_animation_finished():
 		dialogue_sprite.visible = false
 
 func take_damage():
+	if is_sinking: return
 	health -= 1
 	if health <= 0:
 		fsm.change_state("deadhit")
 	else:
 		fsm.change_state("hit")
 
-# --- BLOK KODE BARU UNTUK KEKEBALAN ---
 func start_invulnerability():
+	if invulnerability_tween and invulnerability_tween.is_valid():
+		invulnerability_tween.kill()
+
 	is_invulnerable = true
 	invulnerability_timer.start()
 	
-	var tween = create_tween()
-	tween.set_loops(5) # Atur jumlah kedipan di sini
-	tween.tween_property(sprite, "modulate:a", 0.3, 0.1)
-	tween.tween_property(sprite, "modulate:a", 1.0, 0.1)
+	invulnerability_tween = create_tween()
+	# --- PERUBAHAN 2: Sesuaikan jumlah loop agar pas dengan 2 detik ---
+	# 2 detik / (0.1s + 0.1s) per loop = 10 loop
+	invulnerability_tween.set_loops(10)
+	invulnerability_tween.tween_property(sprite, "modulate:a", 0.3, 0.1)
+	invulnerability_tween.tween_property(sprite, "modulate:a", 1.0, 0.1)
+
+# Fungsi ini tidak perlu diubah, biarkan saja
+func stop_invulnerability():
+	if not is_invulnerable: return
+	invulnerability_timer.stop()
+	_on_invulnerability_timeout()
 
 func _on_invulnerability_timeout():
 	is_invulnerable = false
+	
+	if invulnerability_tween and invulnerability_tween.is_valid():
+		invulnerability_tween.kill()
+		
 	sprite.modulate.a = 1.0
-# --- AKHIR BLOK KODE BARU ---
 
 func _on_hurtbox_area_entered(area: Area2D):
-	# DIUBAH: Ditambahkan pengecekan 'is_invulnerable'
-	if is_invulnerable or fsm.current_state in ["deadhit", "deadground", "hit"]: return
-
+	if is_invulnerable or fsm.current_state in ["deadhit", "deadground", "hit"] or is_sinking:
+		return
 	if area.is_in_group("player_attack"):
 		var collision_shape = area.get_node_or_null("CollisionShape2D")
 		if collision_shape and not collision_shape.disabled:
 			take_damage()
 
 func _on_animation_finished():
+	if is_sinking: return
 	var current_state_node = fsm.current_state_node
 	if current_state_node and current_state_node.has_method("on_animation_finished"):
 		current_state_node.on_animation_finished()
@@ -200,3 +222,16 @@ func _on_attack_area_area_entered(area: Area2D):
 		if parent and parent is Player:
 			if parent.has_method("take_damage"):
 				parent.take_damage(1)
+
+func start_sinking():
+	if is_sinking or fsm.current_state in ["deadhit", "deadground"]: return
+	is_sinking = true
+	fsm.set_physics_process(false)
+	if sprite.sprite_frames.has_animation("fall"):
+		sprite.play("fall")
+	set_collision_mask_value(2, false)
+	set_collision_layer_value(3, false)
+
+func _on_off_screen_notifier_screen_exited():
+	if is_sinking:
+		queue_free()

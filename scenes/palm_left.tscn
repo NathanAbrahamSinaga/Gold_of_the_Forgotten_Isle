@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://42mehryibh6t"]
+
+[ext_resource type="Texture2D" uid="uid://cnu1kurxjp4ny" path="res://assets/captain/Palm Tree Island/Sprites/Back Palm Trees/Back Palm Tree Right 01.png" id="1_odomi"]
+[ext_resource type="Texture2D" uid="uid://bqilh82kup8r7" path="res://assets/captain/Palm Tree Island/Sprites/Back Palm Trees/Back Palm Tree Right 02.png" id="2_ms52u"]
+[ext_resource type="Texture2D" uid="uid://drmrgqq2scbpp" path="res://assets/captain/Palm Tree Island/Sprites/Back Palm Trees/Back Palm Tree Right 03.png" id="3_is57g"]
+[ext_resource type="Texture2D" uid="uid://b0plgttemepej" path="res://assets/captain/Palm Tree Island/Sprites/Back Palm Trees/Back Palm Tree Right 04.png" id="4_utdcs"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g760g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_odomi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ms52u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_is57g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_utdcs")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="PalmLeft" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_g760g")
+autoplay = "default"

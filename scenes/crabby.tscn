@@ -207,7 +207,7 @@ animations = [{
 size = Vector2(20, 19)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_thckp"]
-size = Vector2(31, 16)
+size = Vector2(40, 16)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7siam"]
 size = Vector2(39.2, 21)
@@ -367,8 +367,7 @@ collision_mask = 8
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
-visible = false
-position = Vector2(5.5, 1)
+position = Vector2(3, 1)
 shape = SubResource("RectangleShape2D_thckp")
 
 [node name="DetectionArea" type="Area2D" parent="."]
@@ -386,7 +385,6 @@ collision_layer = 16
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
-visible = false
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_2xeco")
 
@@ -395,9 +393,9 @@ sprite_frames = SubResource("SpriteFrames_aqiol")
 animation = &"attack_effect"
 
 [node name="DialogueSprite" type="AnimatedSprite2D" parent="."]
-position = Vector2(0, -20)
+position = Vector2(5, -20)
 sprite_frames = SubResource("SpriteFrames_kyp1f")
-animation = &"dead_in"
+animation = &"exclamation_out"
 
 [node name="DustParticles" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_fwsbp")
@@ -406,3 +404,6 @@ animation = &"run"
 [node name="InvulnerabilityTimer" type="Timer" parent="."]
 wait_time = 2.0
 one_shot = true
+
+[node name="OffScreenNotifier" type="VisibleOnScreenEnabler2D" parent="."]
+rect = Rect2(10, -20, 20, 0)

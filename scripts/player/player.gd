@@ -13,10 +13,16 @@ class_name Player
 @onready var invulnerability_timer = $InvulnerabilityTimer
 @onready var dialogue_sprite = $DialogueSprite
 @onready var dust_particles = $DustParticles
+@onready var off_screen_notifier = $OffScreenNotifier
+
+# --- PERUBAHAN 1: Tambahkan konstanta untuk durasi jeda ---
+const RESPAWN_DELAY = 1.0 # Jeda dalam detik sebelum scene di-reload
 
 var attack_combo = 0
 var health = 10
 var is_invulnerable = false
+var is_sinking = false
+var is_respawning = false # Flag untuk mencegah reload ganda
 
 const AIR_MULTIPLIER = 0.7
 const MAX_SPEED = 90.0
@@ -75,35 +81,33 @@ func _ready():
 		dialogue_sprite.animation_finished.connect(_on_dialogue_sprite_animation_finished)
 
 	if dust_particles:
-		# Sembunyikan node partikel debu utama karena kita akan mengaturnya via kode
 		dust_particles.visible = false
 		dust_particles.animation_finished.connect(_on_dust_particles_animation_finished)
+		
+	off_screen_notifier.screen_exited.connect(_on_off_screen_notifier_screen_exited)
+
 
 func _physics_process(delta):
+	if is_sinking:
+		velocity.y = move_toward(velocity.y, TERMINAL_VELOCITY * 2, FALL_GRAVITY * 1.5 * delta)
+		move_and_slide()
+		return
+
 	input.update()
 	fsm._physics_update(delta)
 
 func play_dust_effect(animation_name: String):
 	if not dust_particles: return
 	
-	# PERUBAHAN UTAMA: Logika untuk memisahkan efek Jump
 	if animation_name == "jump":
-		# Buat node AnimatedSprite2D sementara
 		var temp_dust = AnimatedSprite2D.new()
-		# Salin frame animasi dari node partikel debu kita
 		temp_dust.sprite_frames = dust_particles.sprite_frames
-		# Tambahkan node sementara ini ke parent dari player (ke level utama)
 		get_parent().add_child(temp_dust)
-		# Atur posisi globalnya agar sama dengan posisi partikel debu saat ini
 		temp_dust.global_position = dust_particles.global_position
-		# Atur arah hadapnya
 		temp_dust.flip_h = sprite.flip_h
-		# Mainkan animasi
 		temp_dust.play(animation_name)
-		# Sambungkan sinyal agar node ini hancur sendiri setelah animasi selesai
 		temp_dust.animation_finished.connect(temp_dust.queue_free)
 	else:
-		# Untuk animasi "run" dan "fall", gunakan metode lama karena player ada di tanah
 		dust_particles.position.x = 0
 		if animation_name in ["fall", "run"]:
 			dust_particles.position.y = 3
@@ -115,7 +119,6 @@ func play_dust_effect(animation_name: String):
 		dust_particles.visible = true
 
 func _on_dust_particles_animation_finished():
-	# Fungsi ini sekarang hanya untuk menyembunyikan partikel "run" dan "fall"
 	if dust_particles:
 		dust_particles.visible = false
 
@@ -134,7 +137,7 @@ func _on_dialogue_sprite_animation_finished():
 		dialogue_sprite.visible = false
 
 func take_damage(amount: int = 1):
-	if is_invulnerable or fsm.current_state in ["hit", "dead"]:
+	if is_invulnerable or fsm.current_state in ["hit", "dead"] or is_sinking:
 		return
 	
 	health -= amount
@@ -177,3 +180,25 @@ func _on_combo_timer_timeout():
 
 func _on_sword_effect_animation_finished():
 	sword_effect.visible = false
+
+func start_sinking():
+	if is_sinking or fsm.current_state == "dead": return
+	
+	is_sinking = true
+	fsm.change_state("fall")
+	
+	set_collision_mask_value(2, false)
+	set_collision_mask_value(3, false)
+	set_collision_mask_value(5, false)
+
+# --- PERUBAHAN 2: Ubah fungsi ini menjadi async ---
+func _on_off_screen_notifier_screen_exited():
+	# Cek apakah player sedang tenggelam dan belum dalam proses respawn
+	if is_sinking and not is_respawning:
+		is_respawning = true # Tandai bahwa proses respawn sudah dimulai
+		
+		# Perintah ini akan membuat kode berhenti sejenak selama RESPAWN_DELAY detik
+		await get_tree().create_timer(RESPAWN_DELAY).timeout
+		
+		# Setelah jeda selesai, reload scene
+		get_tree().reload_current_scene()

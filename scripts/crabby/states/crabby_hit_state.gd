@@ -7,7 +7,7 @@ func enter():
 	object.velocity.x = 0
 	object.contact_cooldown = object.CONTACT_COOLDOWN_TIME
 	
-	object.start_invulnerability() # BARU: Panggil fungsi untuk memulai kekebalan
+	object.start_invulnerability()
 	
 	print("Crabby HIT")
 	
@@ -28,6 +28,10 @@ func on_animation_finished():
 		change_state("run")
 
 func exit():
+	# --- PERUBAHAN KUNCI: HAPUS BARIS DI BAWAH INI ---
+	# object.stop_invulnerability()  <-- BARIS INI DIHAPUS
+	
+	# Aktifkan kembali hurtbox jika Crabby belum mati.
 	if object.hurtbox and object.health > 0:
 		object.hurtbox.monitoring = true
 		object.hurtbox.monitorable = true

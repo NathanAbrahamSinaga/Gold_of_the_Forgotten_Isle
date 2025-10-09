@@ -1,0 +1,132 @@
+[gd_scene load_steps=22 format=3 uid="uid://s14xkqhr8r2u"]
+
+[ext_resource type="Script" uid="uid://4xfj50asqua3" path="res://scripts/water/water_zone.gd" id="1_nah4c"]
+[ext_resource type="Texture2D" uid="uid://b2laksl46s148" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Bottom/1.png" id="1_t72qe"]
+[ext_resource type="Texture2D" uid="uid://dcqbdn8ysgvxr" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/1.png" id="2_nah4c"]
+[ext_resource type="Texture2D" uid="uid://bv3uyd041mjwp" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/2.png" id="3_neofh"]
+[ext_resource type="Texture2D" uid="uid://o6tksg0o8utl" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/3.png" id="4_jl211"]
+[ext_resource type="Texture2D" uid="uid://lquvtxsf7cay" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/4.png" id="5_my0tt"]
+[ext_resource type="Texture2D" uid="uid://ck16v60dvhwha" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/1.png" id="6_d7sv3"]
+[ext_resource type="Texture2D" uid="uid://bhripfk7sf4mv" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/2.png" id="7_7h2rj"]
+[ext_resource type="Texture2D" uid="uid://cpk7dvks64e5t" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/3.png" id="8_kxkwn"]
+[ext_resource type="Texture2D" uid="uid://dx67kmcgigt0m" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/4.png" id="9_pno1o"]
+[ext_resource type="Texture2D" uid="uid://dtqw11ki437tm" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/5.png" id="10_i7nux"]
+[ext_resource type="Texture2D" uid="uid://rp43xailu8ip" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/6.png" id="11_t13q1"]
+[ext_resource type="Texture2D" uid="uid://bk04b5v2tikmo" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/1.png" id="12_h6qo7"]
+[ext_resource type="Texture2D" uid="uid://b882wivo3a58s" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/2.png" id="13_j8y8x"]
+[ext_resource type="Texture2D" uid="uid://bfhv07mt6msn3" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/4.png" id="15_epjw1"]
+[ext_resource type="Texture2D" uid="uid://bcm13syon8f62" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/5.png" id="16_tbbg5"]
+[ext_resource type="Texture2D" uid="uid://bi15xt5ue23e0" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/6.png" id="17_wpatf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3mo8l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_nah4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_neofh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jl211")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_my0tt")
+}],
+"loop": true,
+"name": &"surface",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t72qe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_d7sv3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7h2rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_kxkwn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pno1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_i7nux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_t13q1")
+}],
+"loop": true,
+"name": &"reflex_1",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nah4c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_h6qo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_j8y8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_epjw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_tbbg5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wpatf")
+}],
+"loop": true,
+"name": &"reflex_2",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mo8l"]
+size = Vector2(345, 25)
+
+[node name="WaterZone" type="Node2D"]
+
+[node name="WaterVisuals" type="Node2D" parent="."]
+
+[node name="WaterBottom" type="Sprite2D" parent="WaterVisuals"]
+position = Vector2(124.5, 32)
+scale = Vector2(3.59375, 1)
+texture = ExtResource("1_t72qe")
+
+[node name="WaterTop" type="AnimatedSprite2D" parent="WaterVisuals"]
+position = Vector2(124.5, 0)
+scale = Vector2(3.59375, 1)
+sprite_frames = SubResource("SpriteFrames_3mo8l")
+animation = &"surface"
+autoplay = "surface"
+frame_progress = 0.6140218
+
+[node name="Reflexes1" type="AnimatedSprite2D" parent="WaterVisuals"]
+position = Vector2(202, 4)
+sprite_frames = SubResource("SpriteFrames_t72qe")
+animation = &"reflex_1"
+autoplay = "reflex_1"
+frame_progress = 0.43810308
+
+[node name="Reflexes2" type="AnimatedSprite2D" parent="WaterVisuals"]
+position = Vector2(13, 5)
+sprite_frames = SubResource("SpriteFrames_nah4c")
+animation = &"reflex_2"
+autoplay = "reflex_2"
+frame_progress = 0.56597114
+
+[node name="WaterArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 5
+script = ExtResource("1_nah4c")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterArea"]
+position = Vector2(124.5, -2.5)
+shape = SubResource("RectangleShape2D_3mo8l")

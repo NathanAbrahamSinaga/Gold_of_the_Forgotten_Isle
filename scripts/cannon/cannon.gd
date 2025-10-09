@@ -1,3 +1,5 @@
+# scripts/cannon/cannon.gd
+
 extends CharacterBody2D
 class_name Cannon
 
@@ -9,18 +11,26 @@ class_name Cannon
 @onready var attack_effect = $AttackEffect
 @onready var fire_sfx = $FireSFX
 @onready var destroyed_sfx = $DestroyedSFX
+@onready var invulnerability_timer = $InvulnerabilityTimer
 
 var cannon_ball_scene = preload("res://scenes/cannon_ball.tscn")
 
 var health = 3
 var player_ref = null
 var can_fire = true
+var is_invulnerable = false
+
+# --- PERUBAHAN 1: Tambahkan variabel untuk menyimpan tween ---
+var invulnerability_tween: Tween
 
 @export var initial_direction = -1
 @export var attack_effect_offset: Vector2 = Vector2(20, 0)
 
 func _ready():
 	sprite.flip_h = (initial_direction == 1)
+	
+	# --- PERUBAHAN 2: Atur durasi timer kebal di sini ---
+	invulnerability_timer.wait_time = 2.0
 	
 	set_collision_layer_value(3, true)
 	set_collision_mask_value(2, true)
@@ -32,6 +42,7 @@ func _ready():
 	detection_area.body_entered.connect(_on_detection_area_body_entered)
 	detection_area.body_exited.connect(_on_detection_area_body_exited)
 	hurtbox.area_entered.connect(_on_hurtbox_area_entered)
+	invulnerability_timer.timeout.connect(_on_invulnerability_timeout)
 	
 	if attack_effect:
 		attack_effect.visible = false
@@ -49,6 +60,33 @@ func take_damage():
 		fsm.change_state("destroyed")
 	else:
 		fsm.change_state("hit")
+
+# --- PERUBAHAN 3: Modifikasi fungsi start_invulnerability ---
+func start_invulnerability():
+	# Hentikan tween lama jika kebetulan masih berjalan
+	if invulnerability_tween and invulnerability_tween.is_valid():
+		invulnerability_tween.kill()
+
+	is_invulnerable = true
+	invulnerability_timer.start()
+	
+	# Simpan tween baru ke dalam variabel
+	invulnerability_tween = create_tween()
+	# Sesuaikan jumlah loop agar pas dengan 2 detik
+	invulnerability_tween.set_loops(10)
+	invulnerability_tween.tween_property(sprite, "modulate:a", 0.3, 0.1)
+	invulnerability_tween.tween_property(sprite, "modulate:a", 1.0, 0.1)
+
+# --- PERUBAHAN 4: Modifikasi fungsi _on_invulnerability_timeout ---
+func _on_invulnerability_timeout():
+	is_invulnerable = false
+	
+	# Hentikan paksa tween kelap-kelip saat status kebal berakhir
+	if invulnerability_tween and invulnerability_tween.is_valid():
+		invulnerability_tween.kill()
+		
+	# Pastikan sprite kembali normal (tidak transparan)
+	sprite.modulate.a = 1.0
 
 func fire():
 	if not cannon_ball_scene: return
@@ -114,6 +152,6 @@ func _on_detection_area_body_exited(body: Node2D):
 		player_ref = null
 
 func _on_hurtbox_area_entered(area: Area2D):
-	if fsm.current_state == "destroyed": return
+	if fsm.current_state == "destroyed" or is_invulnerable: return
 	if area.is_in_group("player_attack"):
 		take_damage()

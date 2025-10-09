@@ -196,3 +196,7 @@ bus = &"SFX"
 visible = false
 sprite_frames = SubResource("SpriteFrames_td0p0")
 animation = &"fire_effect"
+
+[node name="InvulnerabilityTimer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true

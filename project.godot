@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="versi 9 (Copy)"
+config/name="versi 12 (Copy)"
 run/main_scene="uid://dnekw1ik6mw7h"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
