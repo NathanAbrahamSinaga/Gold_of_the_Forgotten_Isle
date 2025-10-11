@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3 uid="uid://bf3d8flh6iwvb"]
+
+[ext_resource type="Texture2D" uid="uid://xruup46o2tb4" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 01.png" id="1_v1b7x"]
+[ext_resource type="Texture2D" uid="uid://e7wiwo7mgghm" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 02.png" id="2_8sdy5"]
+[ext_resource type="Texture2D" uid="uid://dmftsgojuftrm" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 03.png" id="3_k85ub"]
+[ext_resource type="Texture2D" uid="uid://dy6n6xtdqvcqc" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 04.png" id="4_oifjw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vc5cj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_v1b7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8sdy5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_k85ub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_oifjw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_11yus"]
+size = Vector2(27, 22)
+
+[node name="PalmWithCollision" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_vc5cj")
+autoplay = "default"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 37
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_11yus")

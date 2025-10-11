@@ -1,0 +1,846 @@
+[gd_scene load_steps=68 format=3 uid="uid://bjv6uvhvqirsh"]
+
+[ext_resource type="Script" uid="uid://b4kx5k3nkjn4f" path="res://scripts/level.gd" id="1_7tcdn"]
+[ext_resource type="PackedScene" uid="uid://dwa5m5qwfc1wy" path="res://scenes/palm_reguler.tscn" id="1_to6s4"]
+[ext_resource type="PackedScene" uid="uid://42mehryibh6t" path="res://scenes/palm_left.tscn" id="2_7tcdn"]
+[ext_resource type="Texture2D" uid="uid://cunai7rwyhxab" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 01.png" id="3_4gp5p"]
+[ext_resource type="Texture2D" uid="uid://ngsdrisk1hg1" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 02.png" id="4_y73h4"]
+[ext_resource type="Texture2D" uid="uid://8e3trglt1q06" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 03.png" id="5_yhfkw"]
+[ext_resource type="Texture2D" uid="uid://b1m4duun8g333" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 04.png" id="6_klc0n"]
+[ext_resource type="Texture2D" uid="uid://bmkvdpiyjklgo" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 05.png" id="7_vjklx"]
+[ext_resource type="Texture2D" uid="uid://behq33kawovsj" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 06.png" id="8_kr1sg"]
+[ext_resource type="Texture2D" uid="uid://bm06ws4081a5b" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 07.png" id="9_2viwe"]
+[ext_resource type="Texture2D" uid="uid://d0f623nlstuke" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 08.png" id="10_4x4ny"]
+[ext_resource type="Texture2D" uid="uid://bk3j4bkubiek4" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Flag 09.png" id="11_nlewy"]
+[ext_resource type="Texture2D" uid="uid://ctv4uv4wfie1a" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Flag/Platform.png" id="12_a1ics"]
+[ext_resource type="Texture2D" uid="uid://wyuf46712l10" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 01.png" id="13_noyxt"]
+[ext_resource type="Texture2D" uid="uid://b7ssoq3v2c6d5" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 02.png" id="14_si6rx"]
+[ext_resource type="Texture2D" uid="uid://so4jxmuepmrh" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 03.png" id="15_2msp3"]
+[ext_resource type="Texture2D" uid="uid://cdc3fph8s6t8n" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 04.png" id="16_o06sk"]
+[ext_resource type="Texture2D" uid="uid://bbnd5i4262mtw" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 05.png" id="17_oubbf"]
+[ext_resource type="Texture2D" uid="uid://bwhdl4d0omamm" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 06.png" id="18_n8ojo"]
+[ext_resource type="Texture2D" uid="uid://g5d2qqy4w87g" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 01.png" id="19_bakdn"]
+[ext_resource type="Texture2D" uid="uid://dayehdisrsect" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 02.png" id="20_mryc2"]
+[ext_resource type="Texture2D" uid="uid://fskp3m1osi4u" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 03.png" id="21_qdoqm"]
+[ext_resource type="Texture2D" uid="uid://bm1dq7avsfijw" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 04.png" id="22_1bej8"]
+[ext_resource type="Texture2D" uid="uid://cnsreweuohq81" path="res://assets/captain/Palm Tree Island/Sprites/Objects/Spikes/Spikes.png" id="23_euif0"]
+[ext_resource type="PackedScene" uid="uid://b68ap04qke6sy" path="res://scenes/player.tscn" id="24_gsk44"]
+[ext_resource type="PackedScene" uid="uid://qvryyspmlyo6" path="res://scenes/crabby.tscn" id="25_2h7ry"]
+[ext_resource type="PackedScene" uid="uid://c8nq73gpolohp" path="res://scenes/cannon.tscn" id="26_nc08k"]
+[ext_resource type="Texture2D" uid="uid://b2laksl46s148" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Bottom/1.png" id="27_ppyao"]
+[ext_resource type="Texture2D" uid="uid://dcqbdn8ysgvxr" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/1.png" id="28_fjbmy"]
+[ext_resource type="Texture2D" uid="uid://bv3uyd041mjwp" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/2.png" id="29_dy85j"]
+[ext_resource type="Texture2D" uid="uid://o6tksg0o8utl" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/3.png" id="30_st6wj"]
+[ext_resource type="Texture2D" uid="uid://lquvtxsf7cay" path="res://assets/captain/Merchant Ship/Sprites/Water/Water/Top/4.png" id="31_35oph"]
+[ext_resource type="Texture2D" uid="uid://ck16v60dvhwha" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/1.png" id="32_h8f0m"]
+[ext_resource type="Texture2D" uid="uid://bhripfk7sf4mv" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/2.png" id="33_8n5h7"]
+[ext_resource type="Texture2D" uid="uid://cpk7dvks64e5t" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/3.png" id="34_tdo0a"]
+[ext_resource type="Texture2D" uid="uid://dx67kmcgigt0m" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/4.png" id="35_e0ag7"]
+[ext_resource type="Texture2D" uid="uid://dtqw11ki437tm" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/5.png" id="36_4u0w8"]
+[ext_resource type="Texture2D" uid="uid://rp43xailu8ip" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 1/6.png" id="37_8bg02"]
+[ext_resource type="Texture2D" uid="uid://bk04b5v2tikmo" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/1.png" id="38_tw5hq"]
+[ext_resource type="Texture2D" uid="uid://b882wivo3a58s" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/2.png" id="39_utqtm"]
+[ext_resource type="Texture2D" uid="uid://bfhv07mt6msn3" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/4.png" id="40_uryaf"]
+[ext_resource type="Texture2D" uid="uid://bcm13syon8f62" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/5.png" id="41_8qlih"]
+[ext_resource type="Texture2D" uid="uid://bi15xt5ue23e0" path="res://assets/captain/Merchant Ship/Sprites/Water/Reflexes 2/6.png" id="42_qjd3c"]
+[ext_resource type="Script" uid="uid://4xfj50asqua3" path="res://scripts/water/water_zone.gd" id="43_23032"]
+[ext_resource type="Texture2D" uid="uid://d1b2wbbij17sm" path="res://assets/captain/Palm Tree Island/Sprites/Terrain/Terrain (32x32).png" id="44_7mo3q"]
+[ext_resource type="Texture2D" uid="uid://d1en3tebj5883" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Bottom and Grass (32x32).png" id="45_p0o1f"]
+[ext_resource type="PackedScene" uid="uid://bbcwyt1o3e3f7" path="res://scenes/collectables/gold_coin.tscn" id="46_wrs56"]
+[ext_resource type="PackedScene" uid="uid://s8ps7uagvptu" path="res://scenes/collectables/sword.tscn" id="47_3l8ie"]
+[ext_resource type="Texture2D" uid="uid://xruup46o2tb4" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 01.png" id="48_catv7"]
+[ext_resource type="Texture2D" uid="uid://e7wiwo7mgghm" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 02.png" id="49_22wx4"]
+[ext_resource type="Texture2D" uid="uid://dmftsgojuftrm" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 03.png" id="50_kk6xp"]
+[ext_resource type="Texture2D" uid="uid://dy6n6xtdqvcqc" path="res://assets/captain/Palm Tree Island/Sprites/Front Palm Trees/Front Palm Tree Top 04.png" id="51_t6p44"]
+[ext_resource type="PackedScene" uid="uid://bf3d8flh6iwvb" path="res://scenes/palm_with_collision.tscn" id="52_bn648"]
+[ext_resource type="PackedScene" uid="uid://hdajaeu4p6y8" path="res://scenes/barrel.tscn" id="53_owrre"]
+[ext_resource type="PackedScene" uid="uid://bg3665ks311ls" path="res://scenes/box.tscn" id="54_2nrqj"]
+[ext_resource type="PackedScene" uid="uid://basxj0eksc5wd" path="res://scenes/chest_key.tscn" id="55_ml5n4"]
+[ext_resource type="PackedScene" uid="uid://cbha8jqc4ox1j" path="res://scenes/chest.tscn" id="56_giy80"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kf5aa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_4gp5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_y73h4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yhfkw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_klc0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vjklx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_kr1sg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_2viwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4x4ny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nlewy")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kjtvk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_noyxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_si6rx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_2msp3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_o06sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_oubbf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_n8ojo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bakdn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_mryc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_qdoqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_1bej8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bu4jf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_fjbmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_dy85j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_st6wj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_35oph")
+}],
+"loop": true,
+"name": &"surface",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o7ddy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_h8f0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8n5h7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_tdo0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_e0ag7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_4u0w8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_8bg02")
+}],
+"loop": true,
+"name": &"reflex_1",
+"speed": 10.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0loja"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_tw5hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_utqtm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_uryaf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8qlih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_qjd3c")
+}],
+"loop": true,
+"name": &"reflex_2",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ids8r"]
+size = Vector2(345, 25)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dp3eg"]
+texture = ExtResource("44_7mo3q")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0/terrains_peering_bit/right_side = 0
+1:0/0/terrains_peering_bit/bottom_right_corner = 0
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/bottom_left_corner = 0
+1:0/0/terrains_peering_bit/left_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:0/0/terrains_peering_bit/bottom_side = 0
+2:0/0/terrains_peering_bit/bottom_left_corner = 0
+2:0/0/terrains_peering_bit/left_side = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/terrain = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:0/0/terrains_peering_bit/bottom_side = 0
+6:0/0 = 0
+6:0/0/terrain_set = 0
+6:0/0/terrain = 0
+6:0/0/terrains_peering_bit/right_side = 0
+6:0/0/terrains_peering_bit/bottom_side = 0
+6:0/0/terrains_peering_bit/bottom_left_corner = 0
+6:0/0/terrains_peering_bit/left_side = 0
+6:0/0/terrains_peering_bit/top_left_corner = 0
+6:0/0/terrains_peering_bit/top_side = 0
+6:0/0/terrains_peering_bit/top_right_corner = 0
+7:0/0 = 0
+7:0/0/terrain_set = 0
+7:0/0/terrain = 0
+7:0/0/terrains_peering_bit/right_side = 0
+7:0/0/terrains_peering_bit/bottom_right_corner = 0
+7:0/0/terrains_peering_bit/bottom_side = 0
+7:0/0/terrains_peering_bit/left_side = 0
+7:0/0/terrains_peering_bit/top_left_corner = 0
+7:0/0/terrains_peering_bit/top_side = 0
+7:0/0/terrains_peering_bit/top_right_corner = 0
+9:0/0 = 0
+9:0/0/terrain_set = 0
+9:0/0/terrain = 0
+9:0/0/terrains_peering_bit/right_side = 0
+9:0/0/terrains_peering_bit/bottom_right_corner = 0
+9:0/0/terrains_peering_bit/bottom_side = 0
+9:0/0/terrains_peering_bit/bottom_left_corner = 0
+9:0/0/terrains_peering_bit/left_side = 0
+9:0/0/terrains_peering_bit/top_side = 0
+10:0/0 = 0
+10:0/0/terrain_set = 0
+10:0/0/terrain = 0
+10:0/0/terrains_peering_bit/right_side = 0
+10:0/0/terrains_peering_bit/bottom_side = 0
+10:0/0/terrains_peering_bit/bottom_left_corner = 0
+10:0/0/terrains_peering_bit/left_side = 0
+10:0/0/terrains_peering_bit/top_left_corner = 0
+10:0/0/terrains_peering_bit/top_side = 0
+12:0/0 = 0
+12:0/0/terrain_set = 0
+12:0/0/terrain = 0
+12:0/0/terrains_peering_bit/right_side = 0
+12:0/0/terrains_peering_bit/bottom_right_corner = 0
+12:0/0/terrains_peering_bit/bottom_side = 0
+12:0/0/terrains_peering_bit/left_side = 0
+12:0/0/terrains_peering_bit/top_side = 0
+13:0/0 = 0
+13:0/0/terrain_set = 0
+13:0/0/terrain = 0
+13:0/0/terrains_peering_bit/right_side = 0
+13:0/0/terrains_peering_bit/bottom_side = 0
+13:0/0/terrains_peering_bit/bottom_left_corner = 0
+13:0/0/terrains_peering_bit/left_side = 0
+13:0/0/terrains_peering_bit/top_side = 0
+15:0/0 = 0
+15:0/0/terrain_set = 0
+15:0/0/terrain = 0
+15:0/0/terrains_peering_bit/right_side = 0
+15:0/0/terrains_peering_bit/bottom_side = 0
+15:0/0/terrains_peering_bit/left_side = 0
+15:0/0/terrains_peering_bit/top_side = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0/terrains_peering_bit/right_side = 0
+0:1/0/terrains_peering_bit/bottom_right_corner = 0
+0:1/0/terrains_peering_bit/bottom_side = 0
+0:1/0/terrains_peering_bit/top_side = 0
+0:1/0/terrains_peering_bit/top_right_corner = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/terrains_peering_bit/right_side = 0
+1:1/0/terrains_peering_bit/bottom_right_corner = 0
+1:1/0/terrains_peering_bit/bottom_side = 0
+1:1/0/terrains_peering_bit/bottom_left_corner = 0
+1:1/0/terrains_peering_bit/left_side = 0
+1:1/0/terrains_peering_bit/top_left_corner = 0
+1:1/0/terrains_peering_bit/top_side = 0
+1:1/0/terrains_peering_bit/top_right_corner = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:1/0/terrains_peering_bit/bottom_side = 0
+2:1/0/terrains_peering_bit/bottom_left_corner = 0
+2:1/0/terrains_peering_bit/left_side = 0
+2:1/0/terrains_peering_bit/top_left_corner = 0
+2:1/0/terrains_peering_bit/top_side = 0
+4:1/0 = 0
+4:1/0/terrain_set = 0
+4:1/0/terrain = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:1/0/terrains_peering_bit/bottom_side = 0
+4:1/0/terrains_peering_bit/top_side = 0
+6:1/0 = 0
+6:1/0/terrain_set = 0
+6:1/0/terrain = 0
+6:1/0/terrains_peering_bit/right_side = 0
+6:1/0/terrains_peering_bit/bottom_right_corner = 0
+6:1/0/terrains_peering_bit/bottom_side = 0
+6:1/0/terrains_peering_bit/bottom_left_corner = 0
+6:1/0/terrains_peering_bit/left_side = 0
+6:1/0/terrains_peering_bit/top_left_corner = 0
+6:1/0/terrains_peering_bit/top_side = 0
+7:1/0 = 0
+7:1/0/terrain_set = 0
+7:1/0/terrain = 0
+7:1/0/terrains_peering_bit/right_side = 0
+7:1/0/terrains_peering_bit/bottom_right_corner = 0
+7:1/0/terrains_peering_bit/bottom_side = 0
+7:1/0/terrains_peering_bit/bottom_left_corner = 0
+7:1/0/terrains_peering_bit/left_side = 0
+7:1/0/terrains_peering_bit/top_side = 0
+7:1/0/terrains_peering_bit/top_right_corner = 0
+9:1/0 = 0
+9:1/0/terrain_set = 0
+9:1/0/terrain = 0
+9:1/0/terrains_peering_bit/right_side = 0
+9:1/0/terrains_peering_bit/bottom_right_corner = 0
+9:1/0/terrains_peering_bit/bottom_side = 0
+9:1/0/terrains_peering_bit/left_side = 0
+9:1/0/terrains_peering_bit/top_side = 0
+9:1/0/terrains_peering_bit/top_right_corner = 0
+10:1/0 = 0
+10:1/0/terrain_set = 0
+10:1/0/terrain = 0
+10:1/0/terrains_peering_bit/right_side = 0
+10:1/0/terrains_peering_bit/bottom_side = 0
+10:1/0/terrains_peering_bit/left_side = 0
+10:1/0/terrains_peering_bit/top_left_corner = 0
+10:1/0/terrains_peering_bit/top_side = 0
+10:1/0/terrains_peering_bit/top_right_corner = 0
+12:1/0 = 0
+12:1/0/terrain_set = 0
+12:1/0/terrain = 0
+12:1/0/terrains_peering_bit/right_side = 0
+12:1/0/terrains_peering_bit/bottom_side = 0
+12:1/0/terrains_peering_bit/left_side = 0
+12:1/0/terrains_peering_bit/top_side = 0
+12:1/0/terrains_peering_bit/top_right_corner = 0
+13:1/0 = 0
+13:1/0/terrain_set = 0
+13:1/0/terrain = 0
+13:1/0/terrains_peering_bit/right_side = 0
+13:1/0/terrains_peering_bit/bottom_side = 0
+13:1/0/terrains_peering_bit/left_side = 0
+13:1/0/terrains_peering_bit/top_left_corner = 0
+13:1/0/terrains_peering_bit/top_side = 0
+15:1/0 = 0
+15:1/0/terrain_set = 0
+15:1/0/terrain = 0
+15:1/0/terrains_peering_bit/right_side = 0
+15:1/0/terrains_peering_bit/bottom_side = 0
+15:1/0/terrains_peering_bit/bottom_left_corner = 0
+15:1/0/terrains_peering_bit/left_side = 0
+15:1/0/terrains_peering_bit/top_side = 0
+15:1/0/terrains_peering_bit/top_right_corner = 0
+16:1/0 = 0
+16:1/0/terrain_set = 0
+16:1/0/terrain = 0
+16:1/0/terrains_peering_bit/right_side = 0
+16:1/0/terrains_peering_bit/bottom_right_corner = 0
+16:1/0/terrains_peering_bit/bottom_side = 0
+16:1/0/terrains_peering_bit/left_side = 0
+16:1/0/terrains_peering_bit/top_left_corner = 0
+16:1/0/terrains_peering_bit/top_side = 0
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:2/0/terrains_peering_bit/right_side = 0
+0:2/0/terrains_peering_bit/top_side = 0
+0:2/0/terrains_peering_bit/top_right_corner = 0
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:2/0/terrains_peering_bit/right_side = 0
+1:2/0/terrains_peering_bit/left_side = 0
+1:2/0/terrains_peering_bit/top_left_corner = 0
+1:2/0/terrains_peering_bit/top_side = 0
+1:2/0/terrains_peering_bit/top_right_corner = 0
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:2/0/terrains_peering_bit/left_side = 0
+2:2/0/terrains_peering_bit/top_left_corner = 0
+2:2/0/terrains_peering_bit/top_side = 0
+4:2/0 = 0
+4:2/0/terrain_set = 0
+4:2/0/terrain = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:2/0/terrains_peering_bit/top_side = 0
+6:3/0 = 0
+6:3/0/terrain_set = 0
+6:3/0/terrain = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+6:3/0/terrains_peering_bit/right_side = 0
+6:3/0/terrains_peering_bit/bottom_side = 0
+6:3/0/terrains_peering_bit/top_side = 0
+6:3/0/terrains_peering_bit/top_right_corner = 0
+7:3/0 = 0
+7:3/0/terrain_set = 0
+7:3/0/terrain = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+7:3/0/terrains_peering_bit/bottom_side = 0
+7:3/0/terrains_peering_bit/left_side = 0
+7:3/0/terrains_peering_bit/top_left_corner = 0
+7:3/0/terrains_peering_bit/top_side = 0
+9:3/0 = 0
+9:3/0/terrain_set = 0
+9:3/0/terrain = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+9:3/0/terrains_peering_bit/right_side = 0
+9:3/0/terrains_peering_bit/bottom_side = 0
+9:3/0/terrains_peering_bit/bottom_left_corner = 0
+9:3/0/terrains_peering_bit/left_side = 0
+10:3/0 = 0
+10:3/0/terrain_set = 0
+10:3/0/terrain = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+10:3/0/terrains_peering_bit/right_side = 0
+10:3/0/terrains_peering_bit/bottom_right_corner = 0
+10:3/0/terrains_peering_bit/bottom_side = 0
+10:3/0/terrains_peering_bit/left_side = 0
+12:3/0 = 0
+12:3/0/terrain_set = 0
+12:3/0/terrain = 0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:3/0/terrains_peering_bit/right_side = 0
+12:3/0/terrains_peering_bit/bottom_right_corner = 0
+12:3/0/terrains_peering_bit/bottom_side = 0
+12:3/0/terrains_peering_bit/top_side = 0
+13:3/0 = 0
+13:3/0/terrain_set = 0
+13:3/0/terrain = 0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+13:3/0/terrains_peering_bit/right_side = 0
+13:3/0/terrains_peering_bit/bottom_right_corner = 0
+13:3/0/terrains_peering_bit/bottom_side = 0
+13:3/0/terrains_peering_bit/bottom_left_corner = 0
+13:3/0/terrains_peering_bit/left_side = 0
+15:3/0 = 0
+15:3/0/terrain_set = 0
+15:3/0/terrain = 0
+15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+15:3/0/terrains_peering_bit/right_side = 0
+15:3/0/terrains_peering_bit/bottom_side = 0
+16:3/0 = 0
+16:3/0/terrain_set = 0
+16:3/0/terrain = 0
+16:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+16:3/0/terrains_peering_bit/bottom_side = 0
+16:3/0/terrains_peering_bit/left_side = 0
+0:4/0 = 0
+0:4/0/terrain_set = 0
+0:4/0/terrain = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:4/0/terrains_peering_bit/right_side = 0
+0:4/0/terrains_peering_bit/left_side = 0
+1:4/0 = 0
+1:4/0/terrain_set = 0
+1:4/0/terrain = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:4/0/terrains_peering_bit/right_side = 0
+1:4/0/terrains_peering_bit/left_side = 0
+2:4/0 = 0
+2:4/0/terrain_set = 0
+2:4/0/terrain = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:4/0/terrains_peering_bit/right_side = 0
+2:4/0/terrains_peering_bit/left_side = 0
+4:4/0 = 0
+4:4/0/terrain_set = 0
+4:4/0/terrain = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:4/0/terrains_peering_bit/right_side = 0
+4:4/0/terrains_peering_bit/bottom_right_corner = 0
+4:4/0/terrains_peering_bit/bottom_side = 0
+4:4/0/terrains_peering_bit/bottom_left_corner = 0
+4:4/0/terrains_peering_bit/left_side = 0
+6:4/0 = 0
+6:4/0/terrain_set = 0
+6:4/0/terrain = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+6:4/0/terrains_peering_bit/right_side = 0
+6:4/0/terrains_peering_bit/bottom_right_corner = 0
+6:4/0/terrains_peering_bit/bottom_side = 0
+6:4/0/terrains_peering_bit/top_side = 0
+7:4/0 = 0
+7:4/0/terrain_set = 0
+7:4/0/terrain = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+7:4/0/terrains_peering_bit/bottom_side = 0
+7:4/0/terrains_peering_bit/bottom_left_corner = 0
+7:4/0/terrains_peering_bit/left_side = 0
+7:4/0/terrains_peering_bit/top_side = 0
+9:4/0 = 0
+9:4/0/terrain_set = 0
+9:4/0/terrain = 0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+9:4/0/terrains_peering_bit/right_side = 0
+9:4/0/terrains_peering_bit/left_side = 0
+9:4/0/terrains_peering_bit/top_left_corner = 0
+9:4/0/terrains_peering_bit/top_side = 0
+10:4/0 = 0
+10:4/0/terrain_set = 0
+10:4/0/terrain = 0
+10:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+10:4/0/terrains_peering_bit/right_side = 0
+10:4/0/terrains_peering_bit/left_side = 0
+10:4/0/terrains_peering_bit/top_side = 0
+10:4/0/terrains_peering_bit/top_right_corner = 0
+12:4/0 = 0
+12:4/0/terrain_set = 0
+12:4/0/terrain = 0
+12:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:4/0/terrains_peering_bit/right_side = 0
+12:4/0/terrains_peering_bit/left_side = 0
+12:4/0/terrains_peering_bit/top_side = 0
+13:4/0 = 0
+13:4/0/terrain_set = 0
+13:4/0/terrain = 0
+13:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+13:4/0/terrains_peering_bit/bottom_side = 0
+13:4/0/terrains_peering_bit/left_side = 0
+13:4/0/terrains_peering_bit/top_side = 0
+15:4/0 = 0
+15:4/0/terrain_set = 0
+15:4/0/terrain = 0
+15:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+15:4/0/terrains_peering_bit/right_side = 0
+15:4/0/terrains_peering_bit/top_side = 0
+16:4/0 = 0
+16:4/0/terrain_set = 0
+16:4/0/terrain = 0
+16:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+16:4/0/terrains_peering_bit/left_side = 0
+16:4/0/terrains_peering_bit/top_side = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t5ykj"]
+texture = ExtResource("45_p0o1f")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0ld40"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 2
+physics_layer_0/collision_mask = 0
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Palm Tree Island Ground"
+terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+sources/7 = SubResource("TileSetAtlasSource_t5ykj")
+sources/0 = SubResource("TileSetAtlasSource_dp3eg")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vc5cj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48_catv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_22wx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_kk6xp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_t6p44")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Level1" type="Node2D"]
+script = ExtResource("1_7tcdn")
+
+[node name="PalmTreeBack" type="Node2D" parent="."]
+
+[node name="PalmReguler" parent="PalmTreeBack" instance=ExtResource("1_to6s4")]
+position = Vector2(179, 134)
+
+[node name="PalmLeft" parent="PalmTreeBack" instance=ExtResource("2_7tcdn")]
+position = Vector2(500, 112)
+
+[node name="Ship" type="Node2D" parent="."]
+
+[node name="Flag" type="Node2D" parent="Ship"]
+
+[node name="Flag" type="AnimatedSprite2D" parent="Ship/Flag"]
+position = Vector2(348, 94)
+sprite_frames = SubResource("SpriteFrames_kf5aa")
+autoplay = "default"
+
+[node name="Platform" type="Sprite2D" parent="Ship/Flag"]
+position = Vector2(334, 84)
+texture = ExtResource("12_a1ics")
+
+[node name="Helm" type="Node2D" parent="Ship"]
+
+[node name="Helm" type="AnimatedSprite2D" parent="Ship/Helm"]
+position = Vector2(532, 114)
+sprite_frames = SubResource("SpriteFrames_kjtvk")
+autoplay = "default"
+
+[node name="Spikes" type="Sprite2D" parent="Ship"]
+position = Vector2(842, 113)
+texture = ExtResource("23_euif0")
+
+[node name="Player" parent="." instance=ExtResource("24_gsk44")]
+position = Vector2(61, 148)
+
+[node name="Crabby" type="Node2D" parent="."]
+
+[node name="Crabby2" parent="Crabby" instance=ExtResource("25_2h7ry")]
+position = Vector2(794, 115)
+
+[node name="Crabby3" parent="Crabby" instance=ExtResource("25_2h7ry")]
+position = Vector2(421, 147)
+
+[node name="Crabby4" parent="Crabby" instance=ExtResource("25_2h7ry")]
+position = Vector2(1134, 84)
+
+[node name="Traps" type="Node2D" parent="."]
+
+[node name="Cannon2" parent="Traps" instance=ExtResource("26_nc08k")]
+position = Vector2(686, 116)
+
+[node name="Cannon3" parent="Traps" instance=ExtResource("26_nc08k")]
+position = Vector2(978, 84)
+
+[node name="Water" type="Node2D" parent="."]
+
+[node name="WaterZone" type="Node2D" parent="Water"]
+position = Vector2(747, 171)
+
+[node name="WaterVisuals" type="Node2D" parent="Water/WaterZone"]
+
+[node name="WaterBottom" type="Sprite2D" parent="Water/WaterZone/WaterVisuals"]
+position = Vector2(124.5, 32)
+scale = Vector2(3.59375, 1)
+texture = ExtResource("27_ppyao")
+
+[node name="WaterTop" type="AnimatedSprite2D" parent="Water/WaterZone/WaterVisuals"]
+position = Vector2(124.5, 0)
+scale = Vector2(3.59375, 1)
+sprite_frames = SubResource("SpriteFrames_bu4jf")
+animation = &"surface"
+autoplay = "surface"
+frame_progress = 0.08967812
+
+[node name="Reflexes1" type="AnimatedSprite2D" parent="Water/WaterZone/WaterVisuals"]
+position = Vector2(122, 4)
+sprite_frames = SubResource("SpriteFrames_o7ddy")
+animation = &"reflex_1"
+autoplay = "reflex_1"
+frame_progress = 0.089677885
+
+[node name="Reflexes2" type="AnimatedSprite2D" parent="Water/WaterZone/WaterVisuals"]
+position = Vector2(-39, 4)
+sprite_frames = SubResource("SpriteFrames_0loja")
+animation = &"reflex_2"
+autoplay = "reflex_2"
+frame_progress = 0.33512053
+
+[node name="WaterArea" type="Area2D" parent="Water/WaterZone"]
+collision_layer = 0
+collision_mask = 5
+script = ExtResource("43_23032")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Water/WaterZone/WaterArea"]
+position = Vector2(124.5, -2.5)
+shape = SubResource("RectangleShape2D_ids8r")
+
+[node name="WaterZone2" type="Node2D" parent="Water"]
+position = Vector2(1092, 171)
+
+[node name="WaterVisuals" type="Node2D" parent="Water/WaterZone2"]
+
+[node name="WaterBottom" type="Sprite2D" parent="Water/WaterZone2/WaterVisuals"]
+position = Vector2(124.5, 32)
+scale = Vector2(3.59375, 1)
+texture = ExtResource("27_ppyao")
+
+[node name="WaterTop" type="AnimatedSprite2D" parent="Water/WaterZone2/WaterVisuals"]
+position = Vector2(124.5, 0)
+scale = Vector2(3.59375, 1)
+sprite_frames = SubResource("SpriteFrames_bu4jf")
+animation = &"surface"
+autoplay = "surface"
+
+[node name="Reflexes1" type="AnimatedSprite2D" parent="Water/WaterZone2/WaterVisuals"]
+position = Vector2(185, 4)
+scale = Vector2(1, 0.9953731)
+sprite_frames = SubResource("SpriteFrames_o7ddy")
+animation = &"reflex_1"
+autoplay = "reflex_1"
+frame_progress = 0.98104364
+
+[node name="Reflexes2" type="AnimatedSprite2D" parent="Water/WaterZone2/WaterVisuals"]
+position = Vector2(13, 5)
+sprite_frames = SubResource("SpriteFrames_0loja")
+animation = &"reflex_2"
+autoplay = "reflex_2"
+
+[node name="WaterArea" type="Area2D" parent="Water/WaterZone2"]
+collision_layer = 0
+collision_mask = 5
+script = ExtResource("43_23032")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Water/WaterZone2/WaterArea"]
+position = Vector2(124.5, -2.5)
+shape = SubResource("RectangleShape2D_ids8r")
+
+[node name="Ground" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_0ld40")
+format = 2
+layer_0/tile_data = PackedInt32Array(327680, 0, 0, 393216, 0, 2, 393217, 65536, 2, 327681, 65536, 0, 327682, 65536, 0, 393218, 65536, 2, 393219, 65536, 2, 327683, 851968, 3, 393220, 65536, 2, 327684, 65536, 0, 393221, 65536, 2, 327685, 65536, 0, 327686, 851968, 3, 393222, 65536, 2, 327688, 65536, 0, 393224, 65536, 2, 327689, 851968, 3, 393225, 65536, 2, 393223, 65536, 2, 327687, 65536, 0, 393226, 65536, 2, 327690, 589824, 0, 262154, 262144, 0, 393227, 65536, 2, 327691, 65536, 0, 393228, 65536, 2, 327692, 851968, 3, 393229, 65536, 2, 327693, 65536, 0, 393230, 65536, 2, 393231, 65536, 2, 327695, 851968, 3, 327694, 65536, 0, 393232, 65536, 2, 327696, 458752, 1, 262160, 0, 0, 393233, 65536, 2, 327697, 65536, 1, 262161, 851968, 3, 327698, 65536, 1, 262162, 65536, 0, 393234, 65536, 2, 393235, 65536, 2, 327699, 65536, 1, 262163, 65536, 0, 393236, 65536, 2, 327700, 65536, 1, 262164, 851968, 3, 393237, 131072, 2, 327701, 131072, 1, 262165, 131072, 0, 262167, 0, 0, 327703, 0, 1, 393239, 0, 2, 262168, 65536, 0, 327704, 65536, 1, 393240, 65536, 2, 262169, 851968, 3, 327705, 65536, 1, 393241, 65536, 2, 327706, 131072, 1, 393242, 131072, 2, 262172, 0, 1, 327708, 0, 1, 393244, 0, 2, 196637, 65536, 0, 262173, 65536, 1, 327709, 65536, 1, 393245, 65536, 2, 196638, 131072, 0, 262174, 131072, 1, 327710, 131072, 1, 393246, 131072, 2, 131101, 131073, 2, 131100, 131073, 2, 196626, 65537, 2, 196627, 65537, 2, 196625, 65537, 2, 196624, 131073, 2, 262148, 131073, 2, 262149, 131073, 2, 262150, 131073, 2, 262151, 131073, 2, 262152, 65537, 2, 262153, 65537, 2, 262170, 131072, 0, 196636, 0, 0, 196643, 0, 0, 262179, 0, 1, 327715, 0, 1, 393251, 0, 2, 196644, 65536, 0, 262180, 65536, 1, 327716, 65536, 1, 393252, 65536, 2, 196645, 851968, 3, 262181, 65536, 1, 327717, 65536, 1, 393253, 65536, 2, 262182, 131072, 1, 196646, 131072, 0, 327718, 131072, 1, 393254, 131072, 2)
+
+[node name="Palm2" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_0ld40")
+format = 2
+layer_0/z_index = 1
+layer_0/tile_data = PackedInt32Array(327680, 0, 0, 393216, 0, 2, 393217, 65536, 2, 327681, 65536, 0, 327682, 65536, 0, 393218, 65536, 2, 393219, 65536, 2, 327683, 7, 1, 393220, 65536, 2, 327684, 65536, 0, 393221, 65536, 2, 327685, 65536, 0, 327686, 851968, 3, 393222, 65536, 2, 327688, 65536, 0, 393224, 65536, 2, 327689, 851968, 3, 393225, 65536, 2, 393223, 65536, 2, 327687, 65536, 0, 393226, 65536, 2, 327690, 589824, 0, 262154, 262144, 0, 393227, 65536, 2, 327691, 65536, 0, 393228, 65536, 2, 327692, 851968, 3, 393229, 65536, 2, 327693, 65536, 0, 393230, 65536, 2, 393231, 65536, 2, 327695, 851968, 3, 327694, 65536, 0, 393232, 65536, 2, 327696, 458752, 1, 262160, 0, 0, 393233, 65536, 2, 327697, 65536, 1, 262161, 851968, 3, 327698, 65536, 1, 262162, 65536, 0, 393234, 65536, 2, 393235, 65536, 2, 327699, 65536, 1, 262163, 65536, 0, 393236, 65536, 2, 327700, 65536, 1, 262164, 851968, 3, 393237, 131072, 2, 327701, 131072, 1, 262165, 131072, 0, 393239, 0, 2, 262168, 65536, 0, 327704, 65536, 1, 393240, 65536, 2, 262169, 851968, 3, 327705, 65536, 1, 393241, 65536, 2, 327706, 131072, 1, 393242, 131072, 2, 262172, 0, 1, 327708, 0, 1, 393244, 0, 2, 262173, 65536, 1, 327709, 65536, 1, 393245, 65536, 2, 262174, 65543, 1, 327710, 131072, 1, 393246, 131072, 2, 131100, 131073, 2, 196626, 65537, 2, 196627, 65537, 2, 196625, 65537, 2, 196624, 131073, 2, 262148, 131073, 2, 262149, 131073, 2, 262150, 131073, 2, 262151, 131073, 2, 262152, 65537, 2, 262153, 65537, 2, 262170, 131072, 0, 196636, 0, 0, 131101, 131073, 2, 196637, 65536, 0, 262167, 7, 1, 196631, 7, 0, 262147, 7, 0, 262175, 7, 2, 262176, 131079, 1, 196643, 131079, 0, 196642, 65543, 0)
+
+[node name="Coins" type="Node2D" parent="."]
+
+[node name="GoldCoin2" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(336, 112)
+
+[node name="GoldCoin3" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(488, 144)
+
+[node name="GoldCoin4" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(552, 112)
+
+[node name="GoldCoin5" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(640, 112)
+
+[node name="GoldCoin8" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(920, 80)
+
+[node name="GoldCoin6" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(808, 112)
+
+[node name="GoldCoin7" parent="Coins" instance=ExtResource("46_wrs56")]
+position = Vector2(808, 112)
+
+[node name="Sword" parent="." instance=ExtResource("47_3l8ie")]
+position = Vector2(112, 144)
+
+[node name="PalmTreeFront" type="Node2D" parent="."]
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="PalmTreeFront"]
+position = Vector2(751, 80)
+sprite_frames = SubResource("SpriteFrames_vc5cj")
+autoplay = "default"
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="PalmTreeFront"]
+position = Vector2(111, 112)
+sprite_frames = SubResource("SpriteFrames_vc5cj")
+autoplay = "default"
+
+[node name="PalmWithCollision" parent="PalmTreeFront" instance=ExtResource("52_bn648")]
+position = Vector2(1039, 112)
+
+[node name="PalmWithCollision2" parent="PalmTreeFront" instance=ExtResource("52_bn648")]
+position = Vector2(1104, 80)
+
+[node name="BreakableObject" type="Node2D" parent="."]
+
+[node name="Barrel" parent="BreakableObject" instance=ExtResource("53_owrre")]
+position = Vector2(215, 81)
+collision_mask = 8
+
+[node name="Barrel2" parent="BreakableObject" instance=ExtResource("53_owrre")]
+position = Vector2(211, 34)
+collision_mask = 8
+
+[node name="Box" parent="BreakableObject" instance=ExtResource("54_2nrqj")]
+position = Vector2(259, 74)
+collision_mask = 10
+
+[node name="Box2" parent="BreakableObject" instance=ExtResource("54_2nrqj")]
+position = Vector2(260, 25)
+collision_mask = 10
+
+[node name="Chest" type="Node2D" parent="."]
+
+[node name="ChestKey" parent="Chest" instance=ExtResource("55_ml5n4")]
+position = Vector2(157, 143)
+collision_layer = 256
+
+[node name="Chest" parent="Chest" instance=ExtResource("56_giy80")]
+position = Vector2(297, 145)
+collision_layer = 2

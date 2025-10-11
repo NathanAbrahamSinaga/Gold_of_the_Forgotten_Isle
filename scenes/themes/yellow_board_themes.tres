@@ -1,0 +1,22 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://c64cdtkven55s"]
+
+[ext_resource type="Texture2D" uid="uid://cs14v4nmja52o" path="res://assets/captain/Wood and Paper UI/Sprites/Prefabs/5.png" id="1_wkjif"]
+[ext_resource type="FontFile" uid="uid://44gl8q1xp24d" path="res://assets/captain/Wood and Paper UI/Aseprite/small-text.png" id="2_d74hc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mlv25"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+texture = ExtResource("1_wkjif")
+texture_margin_left = 32.0
+texture_margin_top = 32.0
+texture_margin_right = 32.0
+texture_margin_bottom = 32.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[resource]
+default_font = ExtResource("2_d74hc")
+default_font_size = 8
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_mlv25")

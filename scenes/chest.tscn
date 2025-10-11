@@ -1,0 +1,83 @@
+[gd_scene load_steps=15 format=3 uid="uid://cbha8jqc4ox1j"]
+
+[ext_resource type="AudioStream" uid="uid://qq0gldh8i5ab" path="res://assets/sfx/Gameplay/6. Bullets & Powerups/Powerup_4.wav" id="1_oii8l"]
+[ext_resource type="Texture2D" uid="uid://c0bm14vo7fk7x" path="res://assets/captain/Merchant Ship/Sprites/Chest/Idle/1.png" id="1_udamv"]
+[ext_resource type="Script" uid="uid://cafcrql12t8bh" path="res://scripts/collectable/chest.gd" id="1_up8i7"]
+[ext_resource type="Texture2D" uid="uid://hooyba6gqy36" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/1.png" id="3_nnvde"]
+[ext_resource type="Texture2D" uid="uid://bu3l7kef1dxxw" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/2.png" id="4_sj8sc"]
+[ext_resource type="Texture2D" uid="uid://byfs6uo01yan8" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/3.png" id="5_euan8"]
+[ext_resource type="Texture2D" uid="uid://ck6k0nbwqs7dy" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/4.png" id="6_g5oag"]
+[ext_resource type="Texture2D" uid="uid://bgytu44axqvvv" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/5.png" id="7_0xutf"]
+[ext_resource type="Texture2D" uid="uid://d236vf2nfl8hw" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/6.png" id="8_hi67r"]
+[ext_resource type="Texture2D" uid="uid://c5w8w2m007xbi" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/7.png" id="9_4jbkx"]
+[ext_resource type="Texture2D" uid="uid://bnihn4edkytnd" path="res://assets/captain/Merchant Ship/Sprites/Chest/Unlocked/8.png" id="10_88c7k"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q0kb7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_udamv")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_nnvde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sj8sc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_euan8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_g5oag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0xutf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hi67r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4jbkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_88c7k")
+}],
+"loop": false,
+"name": &"unlocked",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox18e"]
+size = Vector2(30, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7x4mi"]
+size = Vector2(64, 24)
+
+[node name="Chest" type="StaticBody2D"]
+script = ExtResource("1_up8i7")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_q0kb7")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_ox18e")
+
+[node name="InteractionArea" type="Area2D" parent="."]
+collision_layer = 0
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea"]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_7x4mi")
+
+[node name="UnlockSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_oii8l")
+bus = &"SFX"

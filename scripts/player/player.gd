@@ -23,6 +23,7 @@ var health = 10
 var is_invulnerable = false
 var is_sinking = false
 var is_respawning = false # Flag untuk mencegah reload ganda
+var has_key = false # TAMBAHAN: Flag untuk menyimpan chest key
 
 const AIR_MULTIPLIER = 0.7
 const MAX_SPEED = 90.0
