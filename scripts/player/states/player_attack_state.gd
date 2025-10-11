@@ -1,6 +1,13 @@
+# scripts/player/states/player_attack_state.gd
+
 extends PlayerBaseState
 
 @export var effect_offset: Vector2 = Vector2(20, 0)
+# --- TAMBAHAN BARU ---
+# Variabel terpisah untuk mengatur offset hitbox kanan dan kiri.
+@export var hitbox_offset_right_x: float = -15.0
+@export var hitbox_offset_left_x: float = -5.0
+# ---------------------
 
 @onready var sfx = $AttackSFX
 
@@ -15,9 +22,24 @@ func enter():
 	
 	object.attack_hitbox.disabled = false
 	
+	# --- KODE ASLI ANDA UNTUK SWORDEFFECT (TIDAK DIUBAH) ---
 	var player_direction = object.direction if object.direction != 0 else 1
 	object.sword_effect.position = effect_offset * Vector2(player_direction, 1)
 	object.sword_effect.flip_h = object.sprite.flip_h
+	# ---------------------------------------------------------
+	
+	# --- LOGIKA KOREKSI BARU UNTUK ATTACKHITBOX ---
+	# Dapatkan referensi ke node Area2D dari AttackHitbox
+	var attack_hitbox_area = object.get_node("SwordEffect/AttackHitbox")
+	
+	if player_direction == -1:
+		# Jika menghadap ke kiri, gunakan offset untuk arah kiri.
+		attack_hitbox_area.position.x = hitbox_offset_left_x
+	else:
+		# Jika menghadap ke kanan, gunakan offset untuk arah kanan.
+		attack_hitbox_area.position.x = hitbox_offset_right_x
+	# -------------------------------------------
+	
 	object.sword_effect.play("effect_" + str(object.attack_combo))
 	object.sword_effect.visible = true
 	

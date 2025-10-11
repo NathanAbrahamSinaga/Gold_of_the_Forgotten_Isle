@@ -540,6 +540,7 @@ sprite_frames = SubResource("SpriteFrames_v0wtd")
 animation = &"effect_3"
 frame = 2
 frame_progress = 1.0
+flip_h = true
 
 [node name="AttackHitbox" type="Area2D" parent="SwordEffect" groups=["player_attack"]]
 collision_layer = 8

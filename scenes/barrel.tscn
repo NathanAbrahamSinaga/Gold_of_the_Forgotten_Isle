@@ -1,0 +1,96 @@
+[gd_scene load_steps=16 format=3 uid="uid://hdajaeu4p6y8"]
+
+[ext_resource type="Script" uid="uid://iip3y5dguyae" path="res://scripts/breakable_object/barrel.gd" id="1_ptqd7"]
+[ext_resource type="AudioStream" uid="uid://cu0t7qruask6s" path="res://assets/sfx/Gameplay/4. Impact/Hit_3.wav" id="1_q36op"]
+[ext_resource type="Texture2D" uid="uid://bphhh25s1jtuh" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Destroyed/1.png" id="2_61w87"]
+[ext_resource type="Texture2D" uid="uid://b2vpspfy4ncyq" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Destroyed/2.png" id="3_ete54"]
+[ext_resource type="Texture2D" uid="uid://cs5fbcy4tr87l" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Destroyed/3.png" id="4_5rfk5"]
+[ext_resource type="Texture2D" uid="uid://ubtjtyhoy1xd" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Destroyed/4.png" id="5_dmctp"]
+[ext_resource type="Texture2D" uid="uid://cbqsvfppcnna5" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Destroyed/5.png" id="6_wo3fr"]
+[ext_resource type="Texture2D" uid="uid://beftnvtxougr1" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Hit/1.png" id="7_ukraf"]
+[ext_resource type="Texture2D" uid="uid://c8d4l3cih4ecb" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Hit/2.png" id="8_a58us"]
+[ext_resource type="Texture2D" uid="uid://ha8fe0p2wud" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Hit/3.png" id="9_4ok2x"]
+[ext_resource type="Texture2D" uid="uid://qod4vnuxv56g" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Hit/4.png" id="10_6yxw7"]
+[ext_resource type="Texture2D" uid="uid://di41d36h3rjwr" path="res://assets/captain/Merchant Ship/Sprites/Barrel/Idle/1.png" id="11_jkd0o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ete54"]
+size = Vector2(23, 25)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bdev8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_61w87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ete54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5rfk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dmctp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wo3fr")
+}],
+"loop": false,
+"name": &"destroyed",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_ukraf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_a58us")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4ok2x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6yxw7")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_jkd0o")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_61w87"]
+size = Vector2(23, 25)
+
+[node name="Barrel" type="RigidBody2D"]
+collision_layer = 64
+collision_mask = 2
+script = ExtResource("1_ptqd7")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_ete54")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_bdev8")
+animation = &"idle"
+
+[node name="HurtBox" type="Area2D" parent="."]
+collision_layer = 64
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_61w87")
+
+[node name="HitSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_q36op")
+
+[node name="DestroyedSFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_q36op")

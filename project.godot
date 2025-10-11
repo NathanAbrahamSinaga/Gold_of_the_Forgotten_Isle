@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="versi 12 (Copy)"
+config/name="versi 0.02"
 run/main_scene="uid://dnekw1ik6mw7h"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
@@ -62,6 +62,7 @@ btn_attack={
 2d_physics/layer_4="attack_sword"
 2d_physics/layer_5="attack_crabby"
 2d_physics/layer_6="enemy_projectile"
+2d_physics/layer_7="breakable_object"
 
 [rendering]
 

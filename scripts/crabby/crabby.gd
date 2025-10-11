@@ -36,6 +36,9 @@ var is_sinking = false
 
 var invulnerability_tween: Tween
 
+# BARU: Variabel untuk menyimpan impuls pantulan saat mati
+var death_knockback_impulse = Vector2.ZERO
+
 var direction = 1:
 	set(value):
 		direction = value
@@ -48,7 +51,6 @@ var direction = 1:
 func _ready():
 	direction = 1
 	
-	# --- PERUBAHAN 1: Atur durasi timer kebal di sini ---
 	invulnerability_timer.wait_time = 2.0
 	
 	set_collision_layer_value(3, true)
@@ -139,10 +141,23 @@ func _on_dialogue_sprite_animation_finished():
 	if dialogue_sprite.animation.ends_with("_out"):
 		dialogue_sprite.visible = false
 
-func take_damage():
+# DIUBAH: Fungsi ini sekarang menerima 'attack_area' sebagai argumen
+func take_damage(attack_area: Area2D):
 	if is_sinking: return
 	health -= 1
+	
 	if health <= 0:
+		# BARU: Hitung arah dan kekuatan pantulan saat mati
+		var knockback_direction = (global_position - attack_area.global_position).normalized()
+		# Pastikan ada dorongan horizontal
+		if abs(knockback_direction.x) < 0.1:
+			knockback_direction.x = -1.0 if sprite.flip_h else 1.0
+			
+		# Atur kekuatan pantulan (horizontal dan vertikal) - DIKURANGI
+		var horizontal_force = 90.0  # Dari 150.0
+		var vertical_force = -120.0 # Dari -200.0 (Negatif agar ke atas)
+		death_knockback_impulse = Vector2(knockback_direction.x * horizontal_force, vertical_force)
+		
 		fsm.change_state("deadhit")
 	else:
 		fsm.change_state("hit")
@@ -155,13 +170,10 @@ func start_invulnerability():
 	invulnerability_timer.start()
 	
 	invulnerability_tween = create_tween()
-	# --- PERUBAHAN 2: Sesuaikan jumlah loop agar pas dengan 2 detik ---
-	# 2 detik / (0.1s + 0.1s) per loop = 10 loop
 	invulnerability_tween.set_loops(10)
 	invulnerability_tween.tween_property(sprite, "modulate:a", 0.3, 0.1)
 	invulnerability_tween.tween_property(sprite, "modulate:a", 1.0, 0.1)
 
-# Fungsi ini tidak perlu diubah, biarkan saja
 func stop_invulnerability():
 	if not is_invulnerable: return
 	invulnerability_timer.stop()
@@ -181,7 +193,8 @@ func _on_hurtbox_area_entered(area: Area2D):
 	if area.is_in_group("player_attack"):
 		var collision_shape = area.get_node_or_null("CollisionShape2D")
 		if collision_shape and not collision_shape.disabled:
-			take_damage()
+			# DIUBAH: Kirim 'area' penyerang ke fungsi take_damage
+			take_damage(area)
 
 func _on_animation_finished():
 	if is_sinking: return
